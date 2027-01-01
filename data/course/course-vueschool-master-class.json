@@ -1,0 +1,249 @@
+{
+  "version": "0.0.6",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_vueschool_master_class",
+        "url": "https://vueschool.io/courses/the-vuejs-3-master-class",
+        "title": "The Vue.js Master Class",
+        "coverUrl": "https://vueschool.io/storage/media/514e83a572d4e86db2ffdc32fc51d1e6/vuejs-master-class-2024-edition.jpeg",
+        "durationSeconds": null,
+        "publishedAt": "2024-05-28T09:48:00.000Z",
+        "status": "unread",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "updatedAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1XVrsYvECm",
+        "url": "https://www.bilibili.com/video/BV1XVrsYvECm/",
+        "title": "Vue.js大师课程-2024版 - part 1 - vueschool.io - The Vue.js Master Class 2024 Edition",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/9bfe5da240c7e06157023f0babadc47652d8b25a.jpg",
+        "durationSeconds": 34211,
+        "publishedAt": "2025-01-04T11:44:19.000Z",
+        "status": "unread",
+        "createdAt": "2025-01-04T11:44:19.000Z",
+        "updatedAt": "2025-01-04T11:44:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV15xrWYBEoS",
+        "url": "https://www.bilibili.com/video/BV15xrWYBEoS/",
+        "title": "Vue.js大师课程-2024版 - part 2 - vueschool.io - The Vue.js Master Class 2024 Edition",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/9bfe5da240c7e06157023f0babadc47652d8b25a.jpg",
+        "durationSeconds": 8700,
+        "publishedAt": "2025-01-04T12:21:28.000Z",
+        "status": "unread",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "updatedAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [
+      {
+        "resourceAId": "r_BV15xrWYBEoS",
+        "resourceBId": "r_BV1XVrsYvECm",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceAId": "r_BV1XVrsYvECm",
+        "resourceBId": "r_vueschool_master_class",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceAId": "r_BV15xrWYBEoS",
+        "resourceBId": "r_vueschool_master_class",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "updatedAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vueschool",
+        "name": "VueSchool",
+        "tagTypeId": "source",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "updatedAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2025-01-04T11:44:19.000Z",
+        "updatedAt": "2025-01-04T11:44:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_course",
+        "name": "Course",
+        "tagTypeId": "topic",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "updatedAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vue",
+        "name": "Vue",
+        "tagTypeId": "topic",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "updatedAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_vueschool_master_class",
+        "tagId": "t_video",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vueschool_master_class",
+        "tagId": "t_vueschool",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vueschool_master_class",
+        "tagId": "t_course",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vueschool_master_class",
+        "tagId": "t_vue",
+        "createdAt": "2024-05-28T09:48:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1XVrsYvECm",
+        "tagId": "t_video",
+        "createdAt": "2025-01-04T11:44:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1XVrsYvECm",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-01-04T11:44:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1XVrsYvECm",
+        "tagId": "t_course",
+        "createdAt": "2025-01-04T11:44:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1XVrsYvECm",
+        "tagId": "t_vue",
+        "createdAt": "2025-01-04T11:44:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15xrWYBEoS",
+        "tagId": "t_video",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15xrWYBEoS",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15xrWYBEoS",
+        "tagId": "t_course",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15xrWYBEoS",
+        "tagId": "t_vue",
+        "createdAt": "2025-01-04T12:21:28.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_vueschool",
+        "tagId": "t_vueschool",
+        "domain": "vueschool.io",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}
