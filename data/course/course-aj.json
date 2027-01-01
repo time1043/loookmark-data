@@ -1,0 +1,1168 @@
+{
+  "version": "0.0.6",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_electron_2026",
+        "url": "https://www.bilibili.com/video/BV1gMpE6FEG7/",
+        "title": "Electron 简明教程 2026秋",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/70b1cdd3beeb33a2e82a4ec199f0d3d438e6c76a.jpg",
+        "durationSeconds": 31043,
+        "publishedAt": "2026-10-11T11:00:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "updatedAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_react_basic_2024",
+        "url": "https://www.bilibili.com/video/BV1qK421x79b/",
+        "title": "React 简明教程 2024",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/013ab276f84588d07f445ee66121492abe7268f5.jpg",
+        "durationSeconds": 28144,
+        "publishedAt": "2024-03-18T07:15:44.000Z",
+        "status": "unread",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "updatedAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_react_adv_2024",
+        "url": "https://www.bilibili.com/video/BV1ow4m1r7fK/",
+        "title": "React 进阶教程 2024",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/fc5151d336e434fde8854d6681d950fc8437c7e8.jpg",
+        "durationSeconds": 71097,
+        "publishedAt": "2024-07-20T10:25:48.000Z",
+        "status": "unread",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_react_ts_2025",
+        "url": "https://www.bilibili.com/video/BV16EADeCEo3/",
+        "title": "React-TS 教程 2025",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/2650d71dbbcc08559e6b85c131471878c63df5e2.jpg",
+        "durationSeconds": 7230,
+        "publishedAt": "2025-02-23T12:19:59.000Z",
+        "status": "unread",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "updatedAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_react_basic_2026",
+        "url": "https://www.bilibili.com/video/BV1jPvDBxE1C/",
+        "title": "React 简明教程 2026",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/25f9c7525177b0772b4f0c468dd17db3f64f6cec.jpg",
+        "durationSeconds": 22968,
+        "publishedAt": "2026-01-01T06:06:51.000Z",
+        "status": "unread",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "updatedAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_react_adv_2026",
+        "url": "https://www.bilibili.com/video/BV1fS9KBDEoL/",
+        "title": "React 进阶教程 2026春",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/b7ea0b54ccb49a75fa637ab6ec1ad3c1916e3f41.jpg",
+        "durationSeconds": 61195,
+        "publishedAt": "2026-04-03T07:09:40.000Z",
+        "status": "unread",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_nextjs_2026",
+        "url": "https://www.bilibili.com/video/BV1d77C6hEdy/",
+        "title": "Next 简明教程 2026夏",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/7bac0b840b600d444cf4b6cbf0e8eed5cc041831.jpg",
+        "durationSeconds": 23358,
+        "publishedAt": "2026-06-05T11:00:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "updatedAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_rn_2026",
+        "url": "https://www.bilibili.com/video/BV1Y38w6BEGY/",
+        "title": "RN 简明教程 2026夏",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/caf8a6a4b7222fff4b19a75cdae57121d22e751e.jpg",
+        "durationSeconds": 17320,
+        "publishedAt": "2026-08-20T11:00:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "updatedAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_angular_2025",
+        "url": "https://www.bilibili.com/video/BV1ZDpJzbELS/",
+        "title": "Angular 简明教程 2025",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/2a1496b6b72816b8f15127c597d50d98b3595a85.jpg",
+        "durationSeconds": 23300,
+        "publishedAt": "2025-09-13T10:34:37.000Z",
+        "status": "unread",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "updatedAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_angular_2026",
+        "url": "https://www.bilibili.com/video/BV1bvNy6REgT/",
+        "title": "Angular 简明教程 2026夏",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/cea5a0cd3654c802d72d2eb74bf25defee8baf37.jpg",
+        "durationSeconds": 19873,
+        "publishedAt": "2026-07-13T10:00:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "updatedAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_nestjs_2026",
+        "url": "https://www.bilibili.com/video/BV1DbcMzbEkw/",
+        "title": "Nest 简明教程 2026",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/a616f446b19a72dfb7a3954289312ba3d405b894.jpg",
+        "durationSeconds": 38547,
+        "publishedAt": "2026-02-09T09:39:45.000Z",
+        "status": "unread",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_vitest_react_2025",
+        "url": "https://www.bilibili.com/video/BV1DoCiBwEit/",
+        "title": "Vitest-React 2025冬",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/897f255280e3684eedb470d8e08c67f8ce2e7999.jpg",
+        "durationSeconds": 17529,
+        "publishedAt": "2025-11-17T12:38:56.000Z",
+        "status": "unread",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "updatedAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_vitest_vue_2025",
+        "url": "https://www.bilibili.com/video/BV1mNCqBdEHn/",
+        "title": "Vitest-Vue 2025冬",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/1a76440b69bd9ebe81f43584ed28e7aafb3cf68b.jpg",
+        "durationSeconds": 16605,
+        "publishedAt": "2025-11-17T13:05:54.000Z",
+        "status": "unread",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "updatedAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_nodejs_2025",
+        "url": "https://www.bilibili.com/video/BV1GCoBY7ES3/",
+        "title": "NodeJS 简明教程 2025",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/1c02628ec64a0e416a99f1b522e51d328cd8e8ea.jpg",
+        "durationSeconds": 60126,
+        "publishedAt": "2025-03-23T13:07:12.000Z",
+        "status": "unread",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "updatedAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_nodejs_ts_2025",
+        "url": "https://www.bilibili.com/video/BV13HedzLEMR/",
+        "title": "NodeJS-TS 2025",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/fb502822051eadf0a835277a76c7ef1199d8ed2e.jpg",
+        "durationSeconds": 9492,
+        "publishedAt": "2025-08-25T14:45:24.000Z",
+        "status": "unread",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "updatedAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_vue_basic_2024",
+        "url": "https://www.bilibili.com/video/BV1Pb4y157GV/",
+        "title": "Vue 简明教程 2024",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/f9838912c943e1f585b230f00f0691adb59e7414.jpg",
+        "durationSeconds": 33964,
+        "publishedAt": "2023-12-13T12:04:11.000Z",
+        "status": "unread",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "updatedAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_vue_adv_2024",
+        "url": "https://www.bilibili.com/video/BV1XS411c73U/",
+        "title": "Vue 进阶教程 2024",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/ab919ff23cf5510f5365f92f52ad69e5a14b415f.jpg",
+        "durationSeconds": 74196,
+        "publishedAt": "2024-07-17T07:06:28.000Z",
+        "status": "unread",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_vue_basic_2025",
+        "url": "https://www.bilibili.com/video/BV1NNrvYQERH/",
+        "title": "Vue 简明教程 2025",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/dc7626aacea0acbc9307eaea476c45cb25979485.jpg",
+        "durationSeconds": 32776,
+        "publishedAt": "2025-01-08T14:00:35.000Z",
+        "status": "unread",
+        "createdAt": "2025-01-08T14:00:35.000Z",
+        "updatedAt": "2025-01-08T14:00:35.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_vue_ts_2025",
+        "url": "https://www.bilibili.com/video/BV1WRcBeCEAU/",
+        "title": "Vue-TS 教程 2025",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/153b65cc5f78de6876aa6939b7ace18bc50e7615.jpg",
+        "durationSeconds": 7385,
+        "publishedAt": "2025-01-15T11:20:52.000Z",
+        "status": "unread",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "updatedAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_hospital_ticket_fullstack_2023",
+        "url": "https://www.bilibili.com/video/BV1yw411Y7Ta/",
+        "title": "医院报修工单全栈项目（Node + Express + Vue）",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/6455409c85ba07609449e72acdc6dde306f6e24c.jpg",
+        "durationSeconds": 58876,
+        "publishedAt": "2023-09-24T14:32:13.000Z",
+        "status": "unread",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_hdalexjohn",
+        "name": "HDAlexJohn",
+        "tagTypeId": "people",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_course",
+        "name": "Course",
+        "tagTypeId": "topic",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_electron",
+        "name": "Electron",
+        "tagTypeId": "topic",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "updatedAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_crossplatform",
+        "name": "CrossPlatform",
+        "tagTypeId": "topic",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "updatedAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_react",
+        "name": "React",
+        "tagTypeId": "topic",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "updatedAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_typescript",
+        "name": "TypeScript",
+        "tagTypeId": "topic",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "updatedAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_nextjs",
+        "name": "NextJS",
+        "tagTypeId": "topic",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "updatedAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_reactnative",
+        "name": "ReactNative",
+        "tagTypeId": "topic",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "updatedAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_angular",
+        "name": "Angular",
+        "tagTypeId": "topic",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "updatedAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_nestjs",
+        "name": "NestJS",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_backend",
+        "name": "Backend",
+        "tagTypeId": "topic",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "updatedAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vitest",
+        "name": "Vitest",
+        "tagTypeId": "topic",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "updatedAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_testing",
+        "name": "Testing",
+        "tagTypeId": "topic",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "updatedAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vue",
+        "name": "Vue",
+        "tagTypeId": "topic",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_nodejs",
+        "name": "NodeJS",
+        "tagTypeId": "topic",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_express",
+        "name": "Express",
+        "tagTypeId": "topic",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_fullstack",
+        "name": "FullStack",
+        "tagTypeId": "topic",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "updatedAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_video",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_course",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_electron",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_crossplatform",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2024",
+        "tagId": "t_video",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2024",
+        "tagId": "t_bilibili",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2024",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2024",
+        "tagId": "t_course",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2024",
+        "tagId": "t_react",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_video",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_bilibili",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_course",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_react",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_react",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_typescript",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_video",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_course",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_react",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_video",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_course",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_react",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_video",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_course",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_nextjs",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_react",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_video",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_course",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_reactnative",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_react",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_crossplatform",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_angular",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_video",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_course",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_angular",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_video",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_course",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_nestjs",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_backend",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_vitest",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_testing",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_react",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_vitest",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_testing",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_vue",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_nodejs",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_backend",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_nodejs",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_typescript",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_backend",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2024",
+        "tagId": "t_video",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2024",
+        "tagId": "t_bilibili",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2024",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2024",
+        "tagId": "t_course",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2024",
+        "tagId": "t_vue",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_video",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_bilibili",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_course",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_vue",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-01-08T14:00:35.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-01-08T14:00:35.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-01-08T14:00:35.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-01-08T14:00:35.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2025",
+        "tagId": "t_vue",
+        "createdAt": "2025-01-08T14:00:35.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_ts_2025",
+        "tagId": "t_video",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_ts_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_ts_2025",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_ts_2025",
+        "tagId": "t_course",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_ts_2025",
+        "tagId": "t_vue",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_ts_2025",
+        "tagId": "t_typescript",
+        "createdAt": "2025-01-15T11:20:52.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_video",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_bilibili",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_course",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_nodejs",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_vue",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_express",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_hospital_ticket_fullstack_2023",
+        "tagId": "t_fullstack",
+        "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}
