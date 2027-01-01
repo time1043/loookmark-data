@@ -438,6 +438,22 @@
         "createdAt": "2023-09-24T14:32:13.000Z",
         "updatedAt": "2023-09-24T14:32:13.000Z",
         "userId": "user-001"
+      },
+      {
+        "id": "t_concise",
+        "name": "Concise",
+        "tagTypeId": "topic",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "updatedAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_advanced",
+        "name": "Advanced",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
       }
     ],
     "resourceTags": [
@@ -1141,6 +1157,90 @@
         "resourceId": "r_hospital_ticket_fullstack_2023",
         "tagId": "t_fullstack",
         "createdAt": "2023-09-24T14:32:13.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_concise",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2024",
+        "tagId": "t_concise",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_advanced",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_concise",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_advanced",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_concise",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_concise",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_concise",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_concise",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_concise",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_concise",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2024",
+        "tagId": "t_concise",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_advanced",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2025",
+        "tagId": "t_concise",
+        "createdAt": "2025-01-08T14:00:35.000Z",
         "userId": "user-001"
       }
     ],
