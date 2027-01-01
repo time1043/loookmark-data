@@ -1,0 +1,345 @@
+{
+  "version": "0.0.6",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_BV1Dt42157Ma",
+        "url": "https://www.bilibili.com/video/BV1Dt42157Ma/",
+        "title": "Udemy - GraphQL by Example 2023-12",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/1a7477022acaa003237db74e4144de428d882d08.jpg",
+        "durationSeconds": 28695,
+        "publishedAt": "2024-03-02T05:11:48.000Z",
+        "status": "unread",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "updatedAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_udemy_graphql_by_example",
+        "url": "https://www.udemy.com/course/graphql-by-example",
+        "title": "GraphQL by Example",
+        "coverUrl": null,
+        "durationSeconds": null,
+        "publishedAt": null,
+        "status": "unread",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "updatedAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_gh_graphql_by_example",
+        "url": "https://github.com/graphql-by-example",
+        "title": "graphql-by-example — GitHub organization",
+        "coverUrl": null,
+        "durationSeconds": null,
+        "publishedAt": null,
+        "status": "unread",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "updatedAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_gh_graphql_hello_world",
+        "url": "https://github.com/graphql-by-example/hello-world",
+        "title": "graphql-by-example/hello-world",
+        "coverUrl": "https://opengraph.githubassets.com/1/graphql-by-example/hello-world",
+        "durationSeconds": null,
+        "publishedAt": null,
+        "status": "unread",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "updatedAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_gh_graphql_job_board",
+        "url": "https://github.com/graphql-by-example/job-board",
+        "title": "graphql-by-example/job-board",
+        "coverUrl": "https://opengraph.githubassets.com/1/graphql-by-example/job-board",
+        "durationSeconds": null,
+        "publishedAt": null,
+        "status": "unread",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "updatedAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [
+      {
+        "resourceAId": "r_BV1Dt42157Ma",
+        "resourceBId": "r_udemy_graphql_by_example",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceAId": "r_gh_graphql_by_example",
+        "resourceBId": "r_udemy_graphql_by_example",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceAId": "r_gh_graphql_by_example",
+        "resourceBId": "r_gh_graphql_hello_world",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceAId": "r_gh_graphql_by_example",
+        "resourceBId": "r_gh_graphql_job_board",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "updatedAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_repo",
+        "name": "Repo",
+        "tagTypeId": "format",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "updatedAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "updatedAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_udemy",
+        "name": "Udemy",
+        "tagTypeId": "source",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "updatedAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_github",
+        "name": "GitHub",
+        "tagTypeId": "source",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "updatedAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_course",
+        "name": "Course",
+        "tagTypeId": "topic",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "updatedAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_graphql",
+        "name": "GraphQL",
+        "tagTypeId": "topic",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "updatedAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_BV1Dt42157Ma",
+        "tagId": "t_video",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Dt42157Ma",
+        "tagId": "t_bilibili",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Dt42157Ma",
+        "tagId": "t_course",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Dt42157Ma",
+        "tagId": "t_graphql",
+        "createdAt": "2024-03-02T05:11:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_udemy_graphql_by_example",
+        "tagId": "t_video",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_udemy_graphql_by_example",
+        "tagId": "t_udemy",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_udemy_graphql_by_example",
+        "tagId": "t_course",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_udemy_graphql_by_example",
+        "tagId": "t_graphql",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_by_example",
+        "tagId": "t_github",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_by_example",
+        "tagId": "t_course",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_by_example",
+        "tagId": "t_graphql",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_hello_world",
+        "tagId": "t_repo",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_hello_world",
+        "tagId": "t_github",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_hello_world",
+        "tagId": "t_course",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_hello_world",
+        "tagId": "t_graphql",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_job_board",
+        "tagId": "t_repo",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_job_board",
+        "tagId": "t_github",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_job_board",
+        "tagId": "t_course",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_gh_graphql_job_board",
+        "tagId": "t_graphql",
+        "createdAt": "2027-01-01T14:17:30.671Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_udemy",
+        "tagId": "t_udemy",
+        "domain": "udemy.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_github",
+        "tagId": "t_github",
+        "domain": "github.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}
