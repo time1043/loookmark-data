@@ -1,0 +1,269 @@
+{
+  "version": "0.0.5",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_BV1DH4y1z7Ro",
+        "url": "https://www.bilibili.com/video/BV1DH4y1z7Ro/",
+        "title": "释放 OpenAI ChatGPT 的力量：循序渐进的集成指南",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/c6208806117fadf8e04817a7c7ad01c8f28c1313.jpg",
+        "durationSeconds": 529,
+        "status": "unread",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "updatedAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1LX6KBkET3",
+        "url": "https://www.bilibili.com/video/BV1LX6KBkET3/",
+        "title": "真的变天了！20 分钟教你搭好 Clawdbot",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/d45198c20e791e10772d8a9200fd4cc14f52ba3f.jpg",
+        "durationSeconds": 1209,
+        "status": "unread",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "updatedAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV15Ho4BGE8b",
+        "url": "https://www.bilibili.com/video/BV15Ho4BGE8b/",
+        "title": "Web 与 AI：意图导向的下一代 Web",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/fd4983e9f8c725d5b0017ae219731a5d1b92f076.jpg",
+        "durationSeconds": 15787,
+        "status": "unread",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "updatedAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "updatedAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "updatedAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_ai",
+        "name": "AI",
+        "tagTypeId": "topic",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "updatedAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_openai",
+        "name": "OpenAI",
+        "tagTypeId": "topic",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "updatedAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_chatgpt",
+        "name": "ChatGPT",
+        "tagTypeId": "topic",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "updatedAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_clawdbot",
+        "name": "Clawdbot",
+        "tagTypeId": "topic",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "updatedAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_davidondrej",
+        "name": "DavidOndrej",
+        "tagTypeId": "people",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "updatedAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_web",
+        "name": "Web",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "updatedAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_livestream",
+        "name": "Livestream",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "updatedAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_BV1DH4y1z7Ro",
+        "tagId": "t_video",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1DH4y1z7Ro",
+        "tagId": "t_bilibili",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1DH4y1z7Ro",
+        "tagId": "t_ai",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1DH4y1z7Ro",
+        "tagId": "t_openai",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1DH4y1z7Ro",
+        "tagId": "t_chatgpt",
+        "createdAt": "2023-11-01T08:32:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1LX6KBkET3",
+        "tagId": "t_video",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1LX6KBkET3",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1LX6KBkET3",
+        "tagId": "t_ai",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1LX6KBkET3",
+        "tagId": "t_clawdbot",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1LX6KBkET3",
+        "tagId": "t_davidondrej",
+        "createdAt": "2026-01-27T03:24:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15Ho4BGE8b",
+        "tagId": "t_video",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15Ho4BGE8b",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15Ho4BGE8b",
+        "tagId": "t_ai",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15Ho4BGE8b",
+        "tagId": "t_web",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV15Ho4BGE8b",
+        "tagId": "t_livestream",
+        "createdAt": "2026-04-22T13:56:20.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}

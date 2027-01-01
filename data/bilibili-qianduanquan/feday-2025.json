@@ -1,0 +1,825 @@
+{
+  "version": "0.0.5",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_BV1dhB4B8EkD",
+        "url": "https://www.bilibili.com/video/BV1dhB4B8EkD/",
+        "title": "宝玉：Agent 前端落地方案 - 从构建到重构的反思",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/84b443d0832d872ca193d623c4a3bef3b6d5947a.jpg",
+        "durationSeconds": 2375,
+        "status": "unread",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "updatedAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1jDBNBME4S",
+        "url": "https://www.bilibili.com/video/BV1jDBNBME4S/",
+        "title": "阿里云 RDS Supabase + AI Coding：构建前端驱动的 AI 应用生成平台 - 日近",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/22674a804459a5fd142c71d38695339965dba6a8.jpg",
+        "durationSeconds": 2172,
+        "status": "unread",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "updatedAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1VeBLBfE5N",
+        "url": "https://www.bilibili.com/video/BV1VeBLBfE5N/",
+        "title": "超越界面：前端工程师如何塑造 AI 原生应用的未来 - 吴天炜",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/aea5398fff0107f7c95a866342cad473b9bc9aac.jpg",
+        "durationSeconds": 1910,
+        "status": "unread",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "updatedAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1pnB7BjEHm",
+        "url": "https://www.bilibili.com/video/BV1pnB7BjEHm/",
+        "title": "以父之名的创业：AI 时代为孩子打造全新的学习理念 - 张云龙",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/3b331c7a237f48eb056a014ece2fd89040f04a4b.jpg",
+        "durationSeconds": 1245,
+        "status": "unread",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "updatedAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1GCBQBbENv",
+        "url": "https://www.bilibili.com/video/BV1GCBQBbENv/",
+        "title": "AI在营销活动页面制作上的实践与思考 - 仝守玉",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/a6f78617f8fdf4fa6ce182af2179c7528f73bb43.jpg",
+        "durationSeconds": 1762,
+        "status": "unread",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "updatedAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1UFBiBkECu",
+        "url": "https://www.bilibili.com/video/BV1UFBiBkECu/",
+        "title": "个人开发者如何用 AI 助力参与开源基建 - 沈青川",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/dd51b29f9aa813d8e91c07333805cb573d9f3b42.jpg",
+        "durationSeconds": 943,
+        "status": "unread",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "updatedAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1nBvzBYEj7",
+        "url": "https://www.bilibili.com/video/BV1nBvzBYEj7/",
+        "title": "AI 编程的\"认知税\" - 俞天翔",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/86e75822ae2901f2e3a496f6854bf2879a7473cb.jpg",
+        "durationSeconds": 1497,
+        "status": "unread",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "updatedAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV18EvzBjE6j",
+        "url": "https://www.bilibili.com/video/BV18EvzBjE6j/",
+        "title": "Qwen Code 山果：AI Coding，重燃这群工程师年轻的心！",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/e499a0022d2a2d6179ae1402d87af3434b6fee63.jpg",
+        "durationSeconds": 2274,
+        "status": "unread",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "updatedAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1EbvhBqEKK",
+        "url": "https://www.bilibili.com/video/BV1EbvhBqEKK/",
+        "title": "通过自学习用户行为，让语音应用越用越聪明 - 赵恩",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/96b903c632ed885fc2712cfdaf8521c1de037351.jpg",
+        "durationSeconds": 1173,
+        "status": "unread",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "updatedAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1devhBPE69",
+        "url": "https://www.bilibili.com/video/BV1devhBPE69/",
+        "title": "Chrome Built-in AI：装在浏览器里的智能引擎 - 钱俊颖",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/edcbb8eb7ad985aef3355cb112c72a78564c154b.jpg",
+        "durationSeconds": 1366,
+        "status": "unread",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "updatedAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1ZiiTBBEHS",
+        "url": "https://www.bilibili.com/video/BV1ZiiTBBEHS/",
+        "title": "从 next-auth 到 better-auth：如何用几行代码解决用户登录 - 面包",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/ed1fd029dab60fe361de98dca11770c7193fc43c.jpg",
+        "durationSeconds": 1350,
+        "status": "unread",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "updatedAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "updatedAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "updatedAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_feday2025",
+        "name": "FEDAY2025",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "updatedAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_ai",
+        "name": "AI",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "updatedAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_agent",
+        "name": "Agent",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "updatedAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_宝玉",
+        "name": "宝玉",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "updatedAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_supabase",
+        "name": "Supabase",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "updatedAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_aicoding",
+        "name": "AICoding",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "updatedAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_日近",
+        "name": "日近",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "updatedAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_dify",
+        "name": "Dify",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "updatedAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_wutianwei",
+        "name": "WuTianwei",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "updatedAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_startup",
+        "name": "Startup",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "updatedAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_zhangyunlong",
+        "name": "ZhangYunlong",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "updatedAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_dsl",
+        "name": "DSL",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "updatedAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_tongshouyu",
+        "name": "TongShouyu",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "updatedAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_opensource",
+        "name": "OpenSource",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "updatedAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_shenqingchuan",
+        "name": "ShenQingchuan",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "updatedAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_yutianxiang",
+        "name": "YuTianxiang",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "updatedAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_山果",
+        "name": "山果",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "updatedAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_voice",
+        "name": "Voice",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "updatedAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_loiszhao",
+        "name": "LoisZhao",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "updatedAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_chrome",
+        "name": "Chrome",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "updatedAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_webai",
+        "name": "WebAI",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "updatedAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_qianjunying",
+        "name": "QianJunying",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "updatedAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_auth",
+        "name": "Auth",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "updatedAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_fullstack",
+        "name": "FullStack",
+        "tagTypeId": "topic",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "updatedAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_面包",
+        "name": "面包",
+        "tagTypeId": "people",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "updatedAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_BV1dhB4B8EkD",
+        "tagId": "t_video",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1dhB4B8EkD",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1dhB4B8EkD",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1dhB4B8EkD",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1dhB4B8EkD",
+        "tagId": "t_agent",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1dhB4B8EkD",
+        "tagId": "t_宝玉",
+        "createdAt": "2025-12-22T14:35:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1jDBNBME4S",
+        "tagId": "t_video",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1jDBNBME4S",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1jDBNBME4S",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1jDBNBME4S",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1jDBNBME4S",
+        "tagId": "t_supabase",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1jDBNBME4S",
+        "tagId": "t_aicoding",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1jDBNBME4S",
+        "tagId": "t_日近",
+        "createdAt": "2025-12-23T02:47:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1VeBLBfE5N",
+        "tagId": "t_video",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1VeBLBfE5N",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1VeBLBfE5N",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1VeBLBfE5N",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1VeBLBfE5N",
+        "tagId": "t_dify",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1VeBLBfE5N",
+        "tagId": "t_wutianwei",
+        "createdAt": "2025-12-24T06:03:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1pnB7BjEHm",
+        "tagId": "t_video",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1pnB7BjEHm",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1pnB7BjEHm",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1pnB7BjEHm",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1pnB7BjEHm",
+        "tagId": "t_startup",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1pnB7BjEHm",
+        "tagId": "t_zhangyunlong",
+        "createdAt": "2025-12-24T11:24:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1GCBQBbENv",
+        "tagId": "t_video",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1GCBQBbENv",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1GCBQBbENv",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1GCBQBbENv",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1GCBQBbENv",
+        "tagId": "t_dsl",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1GCBQBbENv",
+        "tagId": "t_tongshouyu",
+        "createdAt": "2025-12-25T11:57:10.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1UFBiBkECu",
+        "tagId": "t_video",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1UFBiBkECu",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1UFBiBkECu",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1UFBiBkECu",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1UFBiBkECu",
+        "tagId": "t_opensource",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1UFBiBkECu",
+        "tagId": "t_shenqingchuan",
+        "createdAt": "2025-12-26T14:22:20.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1nBvzBYEj7",
+        "tagId": "t_video",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1nBvzBYEj7",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1nBvzBYEj7",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1nBvzBYEj7",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1nBvzBYEj7",
+        "tagId": "t_aicoding",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1nBvzBYEj7",
+        "tagId": "t_yutianxiang",
+        "createdAt": "2025-12-28T02:31:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV18EvzBjE6j",
+        "tagId": "t_video",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV18EvzBjE6j",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV18EvzBjE6j",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV18EvzBjE6j",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV18EvzBjE6j",
+        "tagId": "t_aicoding",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV18EvzBjE6j",
+        "tagId": "t_agent",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV18EvzBjE6j",
+        "tagId": "t_山果",
+        "createdAt": "2025-12-28T03:30:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1EbvhBqEKK",
+        "tagId": "t_video",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1EbvhBqEKK",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1EbvhBqEKK",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1EbvhBqEKK",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1EbvhBqEKK",
+        "tagId": "t_voice",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1EbvhBqEKK",
+        "tagId": "t_loiszhao",
+        "createdAt": "2025-12-30T04:16:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1devhBPE69",
+        "tagId": "t_video",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1devhBPE69",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1devhBPE69",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1devhBPE69",
+        "tagId": "t_ai",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1devhBPE69",
+        "tagId": "t_chrome",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1devhBPE69",
+        "tagId": "t_webai",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1devhBPE69",
+        "tagId": "t_qianjunying",
+        "createdAt": "2025-12-30T04:21:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1ZiiTBBEHS",
+        "tagId": "t_video",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1ZiiTBBEHS",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1ZiiTBBEHS",
+        "tagId": "t_feday2025",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1ZiiTBBEHS",
+        "tagId": "t_auth",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1ZiiTBBEHS",
+        "tagId": "t_fullstack",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1ZiiTBBEHS",
+        "tagId": "t_面包",
+        "createdAt": "2025-12-31T10:15:43.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}
