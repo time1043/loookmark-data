@@ -11,39 +11,27 @@
     ],
     "resources": [
       {
-        "id": "r_BV1zsSJzhE4F",
-        "url": "https://www.bilibili.com/video/BV1zsSJzhE4F/",
-        "title": "新模型的跑分还能信吗",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/5dda6f87041a5e83203e3819b1f53dc393107e19.jpg",
-        "durationSeconds": 84,
-        "publishedAt": "2026-12-25T11:36:00.000Z",
+        "id": "r_BV1ZnSLzmE3o",
+        "url": "https://www.bilibili.com/video/BV1ZnSLzmE3o/",
+        "title": "DeepSeek是如何在测试中作弊的",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/ffb8a468a5beb01557eb89af7afede3143f2444b.jpg",
+        "durationSeconds": 41,
+        "publishedAt": "2026-12-28T12:00:00.000Z",
         "status": "unread",
-        "createdAt": "2027-01-01T12:00:00.000Z",
-        "updatedAt": "2027-01-01T12:00:00.000Z",
+        "createdAt": "2026-12-28T12:00:00.000Z",
+        "updatedAt": "2026-12-28T12:00:00.000Z",
         "userId": "user-001"
       },
       {
-        "id": "r_BV1JNSnzPESq",
-        "url": "https://www.bilibili.com/video/BV1JNSnzPESq/",
-        "title": "多模态测试没有图片也能拿分？！",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/71dccfefef7d777a2fbb9c76afab9fafe0b7fb6a.jpg",
-        "durationSeconds": 55,
-        "publishedAt": "2026-12-25T11:29:00.000Z",
+        "id": "r_BV1mxSTzGEpr",
+        "url": "https://www.bilibili.com/video/BV1mxSTzGEpr/",
+        "title": "所有人都低估了TypeScript7.1",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/5e6cd848469320aeb1fea65daddd539b7b1bcaa9.jpg",
+        "durationSeconds": 1943,
+        "publishedAt": "2026-12-25T12:30:20.000Z",
         "status": "unread",
-        "createdAt": "2026-12-31T12:00:00.000Z",
-        "updatedAt": "2026-12-31T12:00:00.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1YLSEzUEiN",
-        "url": "https://www.bilibili.com/video/BV1YLSEzUEiN/",
-        "title": "为什么AI跑分是假的",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/b3e7e3d151389e11d2487c995e3bb51360e6caea.jpg",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-25T12:01:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-12-30T12:00:00.000Z",
-        "updatedAt": "2026-12-30T12:00:00.000Z",
+        "createdAt": "2026-12-25T12:30:20.000Z",
+        "updatedAt": "2026-12-25T12:30:20.000Z",
         "userId": "user-001"
       },
       {
@@ -59,15 +47,15 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1ZnSLzmE3o",
-        "url": "https://www.bilibili.com/video/BV1ZnSLzmE3o/",
-        "title": "DeepSeek是如何在测试中作弊的",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/ffb8a468a5beb01557eb89af7afede3143f2444b.jpg",
-        "durationSeconds": 41,
-        "publishedAt": "2026-12-28T12:00:00.000Z",
+        "id": "r_BV1YLSEzUEiN",
+        "url": "https://www.bilibili.com/video/BV1YLSEzUEiN/",
+        "title": "为什么AI跑分是假的",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/b3e7e3d151389e11d2487c995e3bb51360e6caea.jpg",
+        "durationSeconds": 180,
+        "publishedAt": "2026-12-25T12:01:00.000Z",
         "status": "unread",
-        "createdAt": "2026-12-28T12:00:00.000Z",
-        "updatedAt": "2026-12-28T12:00:00.000Z",
+        "createdAt": "2026-12-30T12:00:00.000Z",
+        "updatedAt": "2026-12-30T12:00:00.000Z",
         "userId": "user-001"
       },
       {
@@ -95,15 +83,27 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1mxSTzGEpr",
-        "url": "https://www.bilibili.com/video/BV1mxSTzGEpr/",
-        "title": "所有人都低估了TypeScript7.1",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/5e6cd848469320aeb1fea65daddd539b7b1bcaa9.jpg",
-        "durationSeconds": 1943,
-        "publishedAt": "2026-12-25T12:30:20.000Z",
+        "id": "r_BV1zsSJzhE4F",
+        "url": "https://www.bilibili.com/video/BV1zsSJzhE4F/",
+        "title": "新模型的跑分还能信吗",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/5dda6f87041a5e83203e3819b1f53dc393107e19.jpg",
+        "durationSeconds": 84,
+        "publishedAt": "2026-12-25T11:36:00.000Z",
         "status": "unread",
-        "createdAt": "2026-12-25T12:30:20.000Z",
-        "updatedAt": "2026-12-25T12:30:20.000Z",
+        "createdAt": "2027-01-01T12:00:00.000Z",
+        "updatedAt": "2027-01-01T12:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1JNSnzPESq",
+        "url": "https://www.bilibili.com/video/BV1JNSnzPESq/",
+        "title": "多模态测试没有图片也能拿分？！",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/71dccfefef7d777a2fbb9c76afab9fafe0b7fb6a.jpg",
+        "durationSeconds": 55,
+        "publishedAt": "2026-12-25T11:29:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-12-31T12:00:00.000Z",
+        "updatedAt": "2026-12-31T12:00:00.000Z",
         "userId": "user-001"
       },
       {
@@ -131,18 +131,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1DzCvzyEa2",
-        "url": "https://www.bilibili.com/video/BV1DzCvzyEa2/",
-        "title": "Discord如何存储数万亿条消息",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/8536f8ae71c4a3ddbb7fc816b5a4ea6ab6c69b21.jpg",
-        "durationSeconds": 4582,
-        "publishedAt": "2026-12-04T11:36:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-12-09T10:59:13.000Z",
-        "updatedAt": "2026-12-09T10:59:13.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1wokSzqEF4",
         "url": "https://www.bilibili.com/video/BV1wokSzqEF4/",
         "title": "Cassandra vs ScyllaDB",
@@ -167,27 +155,27 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1drkWzDEPt",
-        "url": "https://www.bilibili.com/video/BV1drkWzDEPt/",
-        "title": "AI攻破密码学？谣言罢了",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/501111f07882bd6c7d3e398ad10711f6759b036e.jpg",
-        "durationSeconds": 494,
-        "publishedAt": "2026-12-04T05:09:46.000Z",
+        "id": "r_BV1DzCvzyEa2",
+        "url": "https://www.bilibili.com/video/BV1DzCvzyEa2/",
+        "title": "Discord如何存储数万亿条消息",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/8536f8ae71c4a3ddbb7fc816b5a4ea6ab6c69b21.jpg",
+        "durationSeconds": 4582,
+        "publishedAt": "2026-12-04T11:36:00.000Z",
         "status": "unread",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "updatedAt": "2026-12-04T05:09:46.000Z",
+        "createdAt": "2026-12-09T10:59:13.000Z",
+        "updatedAt": "2026-12-09T10:59:13.000Z",
         "userId": "user-001"
       },
       {
-        "id": "r_BV1Sk1LzZEvo",
-        "url": "https://www.bilibili.com/video/BV1Sk1LzZEvo/",
-        "title": "Discord如何存储数十亿条消息",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/065a13708e160df2088f998a678d7b90d4448933.jpg",
-        "durationSeconds": 4999,
-        "publishedAt": "2026-11-20T11:09:00.000Z",
+        "id": "r_BV1xXynzYEV4",
+        "url": "https://www.bilibili.com/video/BV1xXynzYEV4/",
+        "title": "一条消息加载20秒 竟是 Java GC扛不住了？",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/f68116ee28e3c59eaa3b1225c23035392a5cb2b0.jpg",
+        "durationSeconds": 216,
+        "publishedAt": "2026-11-20T12:14:00.000Z",
         "status": "unread",
-        "createdAt": "2026-11-29T09:29:59.000Z",
-        "updatedAt": "2026-11-29T09:29:59.000Z",
+        "createdAt": "2026-11-23T08:48:48.000Z",
+        "updatedAt": "2026-11-23T08:48:48.000Z",
         "userId": "user-001"
       },
       {
@@ -215,27 +203,15 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1xXynzYEV4",
-        "url": "https://www.bilibili.com/video/BV1xXynzYEV4/",
-        "title": "一条消息加载20秒 竟是 Java GC扛不住了？",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/f68116ee28e3c59eaa3b1225c23035392a5cb2b0.jpg",
-        "durationSeconds": 216,
-        "publishedAt": "2026-11-20T12:14:00.000Z",
+        "id": "r_BV1Sk1LzZEvo",
+        "url": "https://www.bilibili.com/video/BV1Sk1LzZEvo/",
+        "title": "Discord如何存储数十亿条消息",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/065a13708e160df2088f998a678d7b90d4448933.jpg",
+        "durationSeconds": 4999,
+        "publishedAt": "2026-11-20T11:09:00.000Z",
         "status": "unread",
-        "createdAt": "2026-11-23T08:48:48.000Z",
-        "updatedAt": "2026-11-23T08:48:48.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV12fyVzLEnp",
-        "url": "https://www.bilibili.com/video/BV12fyVzLEnp/",
-        "title": "Discord: 将Go后端迁移到Rust",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/83d66e41da6f15e10bfd49d5b3505668a0760b67.jpg",
-        "durationSeconds": 4710,
-        "publishedAt": "2026-11-13T11:12:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-11-22T06:51:03.000Z",
-        "updatedAt": "2026-11-22T06:51:03.000Z",
+        "createdAt": "2026-11-29T09:29:59.000Z",
+        "updatedAt": "2026-11-29T09:29:59.000Z",
         "userId": "user-001"
       },
       {
@@ -251,15 +227,15 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1gUsg6mE1Q",
-        "url": "https://www.bilibili.com/video/BV1gUsg6mE1Q/",
-        "title": "Golang程序每隔两分钟就卡一下？",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/6561e3c61f64f15fc3436d8bcdb4465727de03a2.jpg",
-        "durationSeconds": 68,
-        "publishedAt": "2026-11-13T11:37:00.000Z",
+        "id": "r_BV1o5sn6SEQ7",
+        "url": "https://www.bilibili.com/video/BV1o5sn6SEQ7/",
+        "title": "Go深度调优多年，不如 Rust 简单优化！",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/f627e2137a7792a4bfefe2ff3cec3c2a51f80576.jpg",
+        "durationSeconds": 186,
+        "publishedAt": "2026-11-13T12:12:00.000Z",
         "status": "unread",
-        "createdAt": "2026-11-17T04:36:26.000Z",
-        "updatedAt": "2026-11-17T04:36:26.000Z",
+        "createdAt": "2026-11-15T08:09:56.000Z",
+        "updatedAt": "2026-11-15T08:09:56.000Z",
         "userId": "user-001"
       },
       {
@@ -275,27 +251,27 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1o5sn6SEQ7",
-        "url": "https://www.bilibili.com/video/BV1o5sn6SEQ7/",
-        "title": "Go深度调优多年，不如 Rust 简单优化！",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/f627e2137a7792a4bfefe2ff3cec3c2a51f80576.jpg",
-        "durationSeconds": 186,
-        "publishedAt": "2026-11-13T12:12:00.000Z",
+        "id": "r_BV1gUsg6mE1Q",
+        "url": "https://www.bilibili.com/video/BV1gUsg6mE1Q/",
+        "title": "Golang程序每隔两分钟就卡一下？",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/6561e3c61f64f15fc3436d8bcdb4465727de03a2.jpg",
+        "durationSeconds": 68,
+        "publishedAt": "2026-11-13T11:37:00.000Z",
         "status": "unread",
-        "createdAt": "2026-11-15T08:09:56.000Z",
-        "updatedAt": "2026-11-15T08:09:56.000Z",
+        "createdAt": "2026-11-17T04:36:26.000Z",
+        "updatedAt": "2026-11-17T04:36:26.000Z",
         "userId": "user-001"
       },
       {
-        "id": "r_BV1W84B6nEVd",
-        "url": "https://www.bilibili.com/video/BV1W84B6nEVd/",
-        "title": "Anthropic内部如何审查代码",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/cbcf0f12874be4fc977a73dbe7c2781b62f36053.jpg",
-        "durationSeconds": 3430,
-        "publishedAt": "2026-10-30T11:11:00.000Z",
+        "id": "r_BV12fyVzLEnp",
+        "url": "https://www.bilibili.com/video/BV12fyVzLEnp/",
+        "title": "Discord: 将Go后端迁移到Rust",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/83d66e41da6f15e10bfd49d5b3505668a0760b67.jpg",
+        "durationSeconds": 4710,
+        "publishedAt": "2026-11-13T11:12:00.000Z",
         "status": "unread",
-        "createdAt": "2026-11-06T08:33:09.000Z",
-        "updatedAt": "2026-11-06T08:33:09.000Z",
+        "createdAt": "2026-11-22T06:51:03.000Z",
+        "updatedAt": "2026-11-22T06:51:03.000Z",
         "userId": "user-001"
       },
       {
@@ -308,6 +284,18 @@
         "status": "unread",
         "createdAt": "2026-11-02T09:57:01.000Z",
         "updatedAt": "2026-11-02T09:57:01.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1W84B6nEVd",
+        "url": "https://www.bilibili.com/video/BV1W84B6nEVd/",
+        "title": "Anthropic内部如何审查代码",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/cbcf0f12874be4fc977a73dbe7c2781b62f36053.jpg",
+        "durationSeconds": 3430,
+        "publishedAt": "2026-10-30T11:11:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-11-06T08:33:09.000Z",
+        "updatedAt": "2026-11-06T08:33:09.000Z",
         "userId": "user-001"
       },
       {
@@ -335,6 +323,18 @@
         "userId": "user-001"
       },
       {
+        "id": "r_BV1ozpR6CESn",
+        "url": "https://www.bilibili.com/video/BV1ozpR6CESn/",
+        "title": "为什么不推荐Tauri(3)",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/eeb0a6ae43684c24688b415a5648767abd4f2eaf.jpg",
+        "durationSeconds": 217,
+        "publishedAt": "2026-10-09T11:44:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-10-12T07:25:38.000Z",
+        "updatedAt": "2026-10-12T07:25:38.000Z",
+        "userId": "user-001"
+      },
+      {
         "id": "r_BV15jJk6cEd6",
         "url": "https://www.bilibili.com/video/BV15jJk6cEd6/",
         "title": "OpenCode: 放弃Tauri回到Electron",
@@ -359,27 +359,15 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1VnWA6fEot",
-        "url": "https://www.bilibili.com/video/BV1VnWA6fEot/",
-        "title": "Paseo: 我错怪Electron了",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/d5d9953243d2d484b3b8f1f544caacf6847de0e9.jpg",
-        "durationSeconds": 1584,
-        "publishedAt": "2026-10-09T11:09:00.000Z",
+        "id": "r_BV1Gepv6jE9i",
+        "url": "https://www.bilibili.com/video/BV1Gepv6jE9i/",
+        "title": "为什么我不推荐Tauri",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/65c80faa11b1e7b2337cb8e8fa0499cc78d4f4b6.jpg",
+        "durationSeconds": 159,
+        "publishedAt": "2026-10-09T11:22:00.000Z",
         "status": "unread",
-        "createdAt": "2026-10-13T07:37:11.000Z",
-        "updatedAt": "2026-10-13T07:37:11.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1ozpR6CESn",
-        "url": "https://www.bilibili.com/video/BV1ozpR6CESn/",
-        "title": "为什么不推荐Tauri(3)",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/eeb0a6ae43684c24688b415a5648767abd4f2eaf.jpg",
-        "durationSeconds": 217,
-        "publishedAt": "2026-10-09T11:44:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-10-12T07:25:38.000Z",
-        "updatedAt": "2026-10-12T07:25:38.000Z",
+        "createdAt": "2026-10-10T07:19:28.000Z",
+        "updatedAt": "2026-10-10T07:19:28.000Z",
         "userId": "user-001"
       },
       {
@@ -395,15 +383,15 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1Gepv6jE9i",
-        "url": "https://www.bilibili.com/video/BV1Gepv6jE9i/",
-        "title": "为什么我不推荐Tauri",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/65c80faa11b1e7b2337cb8e8fa0499cc78d4f4b6.jpg",
-        "durationSeconds": 159,
-        "publishedAt": "2026-10-09T11:22:00.000Z",
+        "id": "r_BV1VnWA6fEot",
+        "url": "https://www.bilibili.com/video/BV1VnWA6fEot/",
+        "title": "Paseo: 我错怪Electron了",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/d5d9953243d2d484b3b8f1f544caacf6847de0e9.jpg",
+        "durationSeconds": 1584,
+        "publishedAt": "2026-10-09T11:09:00.000Z",
         "status": "unread",
-        "createdAt": "2026-10-10T07:19:28.000Z",
-        "updatedAt": "2026-10-10T07:19:28.000Z",
+        "createdAt": "2026-10-13T07:37:11.000Z",
+        "updatedAt": "2026-10-13T07:37:11.000Z",
         "userId": "user-001"
       },
       {
@@ -443,18 +431,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1uQYT64Eo3",
-        "url": "https://www.bilibili.com/video/BV1uQYT64Eo3/",
-        "title": "pnpm11新功能摧毁了全局依赖｜Global Virtual Store说明",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/26bf128245a073a4708b2e257cb3a977b4d0efb2.jpg",
-        "durationSeconds": 1889,
-        "publishedAt": "2026-09-04T11:08:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-09-10T06:58:30.000Z",
-        "updatedAt": "2026-09-10T06:58:30.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1Wbty6uEG7",
         "url": "https://www.bilibili.com/video/BV1Wbty6uEG7/",
         "title": "NestJS12都更新了什么",
@@ -464,6 +440,18 @@
         "status": "unread",
         "createdAt": "2026-09-05T06:24:53.000Z",
         "updatedAt": "2026-09-05T06:24:53.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1uQYT64Eo3",
+        "url": "https://www.bilibili.com/video/BV1uQYT64Eo3/",
+        "title": "pnpm11新功能摧毁了全局依赖｜Global Virtual Store说明",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/26bf128245a073a4708b2e257cb3a977b4d0efb2.jpg",
+        "durationSeconds": 1889,
+        "publishedAt": "2026-09-04T11:08:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-09-10T06:58:30.000Z",
+        "updatedAt": "2026-09-10T06:58:30.000Z",
         "userId": "user-001"
       },
       {
@@ -575,18 +563,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1q1gA6vEby",
-        "url": "https://www.bilibili.com/video/BV1q1gA6vEby/",
-        "title": "kakao pay: 从Java到Kotlin",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/38ea066543280d6da2b8286b028f88560b97c475.jpg",
-        "durationSeconds": 4969,
-        "publishedAt": "2026-08-12T11:14:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-08-14T11:07:56.000Z",
-        "updatedAt": "2026-08-14T11:07:56.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1wTgn6xEDb",
         "url": "https://www.bilibili.com/video/BV1wTgn6xEDb/",
         "title": "Java的设计缺陷",
@@ -596,6 +572,18 @@
         "status": "unread",
         "createdAt": "2026-08-13T07:43:41.000Z",
         "updatedAt": "2026-08-13T07:43:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1q1gA6vEby",
+        "url": "https://www.bilibili.com/video/BV1q1gA6vEby/",
+        "title": "kakao pay: 从Java到Kotlin",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/38ea066543280d6da2b8286b028f88560b97c475.jpg",
+        "durationSeconds": 4969,
+        "publishedAt": "2026-08-12T11:14:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-08-14T11:07:56.000Z",
+        "updatedAt": "2026-08-14T11:07:56.000Z",
         "userId": "user-001"
       },
       {
@@ -635,18 +623,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1AAKN6MEBF",
-        "url": "https://www.bilibili.com/video/BV1AAKN6MEBF/",
-        "title": "Shopify: 构建稳定支付系统的技巧",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/4f0d213fd9fa300bee9295b31d5f566bfe62234f.jpg",
-        "durationSeconds": 3820,
-        "publishedAt": "2026-07-15T11:08:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-07-18T09:52:41.000Z",
-        "updatedAt": "2026-07-18T09:52:41.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1m2K36wEoE",
         "url": "https://www.bilibili.com/video/BV1m2K36wEoE/",
         "title": "为什么UUID和PostgreSQL是黄金搭档",
@@ -656,6 +632,18 @@
         "status": "unread",
         "createdAt": "2026-07-16T10:37:15.000Z",
         "updatedAt": "2026-07-16T10:37:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1AAKN6MEBF",
+        "url": "https://www.bilibili.com/video/BV1AAKN6MEBF/",
+        "title": "Shopify: 构建稳定支付系统的技巧",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/4f0d213fd9fa300bee9295b31d5f566bfe62234f.jpg",
+        "durationSeconds": 3820,
+        "publishedAt": "2026-07-15T11:08:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-07-18T09:52:41.000Z",
+        "updatedAt": "2026-07-18T09:52:41.000Z",
         "userId": "user-001"
       },
       {
@@ -707,18 +695,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1jyMF6QEDk",
-        "url": "https://www.bilibili.com/video/BV1jyMF6QEDk/",
-        "title": "Anthropic受访者: 40%初级岗位会失业",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/8f5740d7a75ce23370d57cf8111f20517b839482.jpg",
-        "durationSeconds": 138,
-        "publishedAt": "2026-07-01T11:57:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-07-04T06:14:15.000Z",
-        "updatedAt": "2026-07-04T06:14:15.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV13fTj6pEtF",
         "url": "https://www.bilibili.com/video/BV13fTj6pEtF/",
         "title": "Anthropic: 女性Vibe Coding时间更少",
@@ -728,6 +704,18 @@
         "status": "unread",
         "createdAt": "2026-07-02T08:00:18.000Z",
         "updatedAt": "2026-07-02T08:00:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1jyMF6QEDk",
+        "url": "https://www.bilibili.com/video/BV1jyMF6QEDk/",
+        "title": "Anthropic受访者: 40%初级岗位会失业",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/8f5740d7a75ce23370d57cf8111f20517b839482.jpg",
+        "durationSeconds": 138,
+        "publishedAt": "2026-07-01T11:57:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-07-04T06:14:15.000Z",
+        "updatedAt": "2026-07-04T06:14:15.000Z",
         "userId": "user-001"
       },
       {
@@ -839,18 +827,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1N4L36EE5G",
-        "url": "https://www.bilibili.com/video/BV1N4L36EE5G/",
-        "title": "Claude选择的技术栈",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/029d56cbfc9a78ceba80ac96ae35ad6b5c1413ac.jpg",
-        "durationSeconds": 4003,
-        "publishedAt": "2026-05-15T11:07:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-05-16T06:17:52.000Z",
-        "updatedAt": "2026-05-16T06:17:52.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1tHL36QENf",
         "url": "https://www.bilibili.com/video/BV1tHL36QENf/",
         "title": "为什么不应该学习国内的技术栈",
@@ -860,6 +836,18 @@
         "status": "unread",
         "createdAt": "2026-05-16T06:09:19.000Z",
         "updatedAt": "2026-05-16T06:09:19.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1N4L36EE5G",
+        "url": "https://www.bilibili.com/video/BV1N4L36EE5G/",
+        "title": "Claude选择的技术栈",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/029d56cbfc9a78ceba80ac96ae35ad6b5c1413ac.jpg",
+        "durationSeconds": 4003,
+        "publishedAt": "2026-05-15T11:07:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-05-16T06:17:52.000Z",
+        "updatedAt": "2026-05-16T06:17:52.000Z",
         "userId": "user-001"
       },
       {
@@ -935,18 +923,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1L4dsBTEZx",
-        "url": "https://www.bilibili.com/video/BV1L4dsBTEZx/",
-        "title": "为什么AI与TS的配合更好",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/89054d577d978921fa107ebb74714ca4fe52d1f5.jpg",
-        "durationSeconds": 3405,
-        "publishedAt": "2026-04-15T11:08:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-04-18T13:45:59.000Z",
-        "updatedAt": "2026-04-18T13:45:59.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1bXdhBCEgT",
         "url": "https://www.bilibili.com/video/BV1bXdhBCEgT/",
         "title": "Java开源受到AI浪潮影响了吗？",
@@ -956,6 +932,18 @@
         "status": "unread",
         "createdAt": "2026-04-16T07:15:38.000Z",
         "updatedAt": "2026-04-16T07:15:38.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1NcdaBMEKF",
+        "url": "https://www.bilibili.com/video/BV1NcdaBMEKF/",
+        "title": "Java开源贡献者数量不如JavaScript?",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/b6dbd86f8167f530c61e31ea955c416c04a69ace.jpg",
+        "durationSeconds": 34,
+        "publishedAt": "2026-04-15T11:41:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-04-16T07:10:08.000Z",
+        "updatedAt": "2026-04-16T07:10:08.000Z",
         "userId": "user-001"
       },
       {
@@ -971,15 +959,15 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1NcdaBMEKF",
-        "url": "https://www.bilibili.com/video/BV1NcdaBMEKF/",
-        "title": "Java开源贡献者数量不如JavaScript?",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/b6dbd86f8167f530c61e31ea955c416c04a69ace.jpg",
-        "durationSeconds": 34,
-        "publishedAt": "2026-04-15T11:41:00.000Z",
+        "id": "r_BV1L4dsBTEZx",
+        "url": "https://www.bilibili.com/video/BV1L4dsBTEZx/",
+        "title": "为什么AI与TS的配合更好",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/89054d577d978921fa107ebb74714ca4fe52d1f5.jpg",
+        "durationSeconds": 3405,
+        "publishedAt": "2026-04-15T11:08:00.000Z",
         "status": "unread",
-        "createdAt": "2026-04-16T07:10:08.000Z",
-        "updatedAt": "2026-04-16T07:10:08.000Z",
+        "createdAt": "2026-04-18T13:45:59.000Z",
+        "updatedAt": "2026-04-18T13:45:59.000Z",
         "userId": "user-001"
       },
       {
@@ -1007,18 +995,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1C4XUBCEfQ",
-        "url": "https://www.bilibili.com/video/BV1C4XUBCEfQ/",
-        "title": "Claude: AI高暴露职业更难入门",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/0d8845ad7672bffe09a7a0287f5002d728d71e9c.jpg",
-        "durationSeconds": 427,
-        "publishedAt": "2026-03-25T11:56:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-03-29T03:41:25.000Z",
-        "updatedAt": "2026-03-29T03:41:25.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1UvXVBnE2x",
         "url": "https://www.bilibili.com/video/BV1UvXVBnE2x/",
         "title": "解放开源？扼杀开源！",
@@ -1031,6 +1007,18 @@
         "userId": "user-001"
       },
       {
+        "id": "r_BV1C4XUBCEfQ",
+        "url": "https://www.bilibili.com/video/BV1C4XUBCEfQ/",
+        "title": "Claude: AI高暴露职业更难入门",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/0d8845ad7672bffe09a7a0287f5002d728d71e9c.jpg",
+        "durationSeconds": 427,
+        "publishedAt": "2026-03-25T11:56:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-03-29T03:41:25.000Z",
+        "updatedAt": "2026-03-29T03:41:25.000Z",
+        "userId": "user-001"
+      },
+      {
         "id": "r_BV1PEXHBNEp9",
         "url": "https://www.bilibili.com/video/BV1PEXHBNEp9/",
         "title": "AI真的提升效率了吗？",
@@ -1040,30 +1028,6 @@
         "status": "unread",
         "createdAt": "2026-03-26T02:53:46.000Z",
         "updatedAt": "2026-03-26T02:53:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1QsQqBHEA2",
-        "url": "https://www.bilibili.com/video/BV1QsQqBHEA2/",
-        "title": "为什么我觉得oxc比Biome要好",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/e8bd6d3523ba7a52f893ad9fce7dad5963f88345.jpg",
-        "durationSeconds": 99,
-        "publishedAt": "2026-03-20T11:37:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-03-24T06:03:18.000Z",
-        "updatedAt": "2026-03-24T06:03:18.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV11uQoBPEX6",
-        "url": "https://www.bilibili.com/video/BV11uQoBPEX6/",
-        "title": "为什么尤雨溪的oxc还不太成熟",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/b2d883f322f1b12fda7df1dbde1492c0010d0795.jpg",
-        "durationSeconds": 245,
-        "publishedAt": "2026-03-20T11:32:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-03-23T05:30:47.000Z",
-        "updatedAt": "2026-03-23T05:30:47.000Z",
         "userId": "user-001"
       },
       {
@@ -1091,15 +1055,27 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV17SAEzkEbL",
-        "url": "https://www.bilibili.com/video/BV17SAEzkEbL/",
-        "title": "为什么你不应该晋升管理岗",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/47e869a81fd21c4c019fbb8d756699ce7c23e03d.jpg",
-        "durationSeconds": 2079,
-        "publishedAt": "2026-03-18T11:13:00.000Z",
+        "id": "r_BV1QsQqBHEA2",
+        "url": "https://www.bilibili.com/video/BV1QsQqBHEA2/",
+        "title": "为什么我觉得oxc比Biome要好",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/e8bd6d3523ba7a52f893ad9fce7dad5963f88345.jpg",
+        "durationSeconds": 99,
+        "publishedAt": "2026-03-20T11:37:00.000Z",
         "status": "unread",
-        "createdAt": "2026-03-20T05:22:46.000Z",
-        "updatedAt": "2026-03-20T05:22:46.000Z",
+        "createdAt": "2026-03-24T06:03:18.000Z",
+        "updatedAt": "2026-03-24T06:03:18.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV11uQoBPEX6",
+        "url": "https://www.bilibili.com/video/BV11uQoBPEX6/",
+        "title": "为什么尤雨溪的oxc还不太成熟",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/b2d883f322f1b12fda7df1dbde1492c0010d0795.jpg",
+        "durationSeconds": 245,
+        "publishedAt": "2026-03-20T11:32:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-03-23T05:30:47.000Z",
+        "updatedAt": "2026-03-23T05:30:47.000Z",
         "userId": "user-001"
       },
       {
@@ -1115,15 +1091,27 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1cRwTz2EkN",
-        "url": "https://www.bilibili.com/video/BV1cRwTz2EkN/",
-        "title": "为什么NestJS如此固执",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/2ecc51aa41a20bb70c58462f1752bf8317ad3012.jpg",
-        "durationSeconds": 767,
-        "publishedAt": "2026-03-11T12:29:00.000Z",
+        "id": "r_BV17SAEzkEbL",
+        "url": "https://www.bilibili.com/video/BV17SAEzkEbL/",
+        "title": "为什么你不应该晋升管理岗",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/47e869a81fd21c4c019fbb8d756699ce7c23e03d.jpg",
+        "durationSeconds": 2079,
+        "publishedAt": "2026-03-18T11:13:00.000Z",
         "status": "unread",
-        "createdAt": "2026-03-15T06:25:44.000Z",
-        "updatedAt": "2026-03-15T06:25:44.000Z",
+        "createdAt": "2026-03-20T05:22:46.000Z",
+        "updatedAt": "2026-03-20T05:22:46.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1LSwJzBEFg",
+        "url": "https://www.bilibili.com/video/BV1LSwJzBEFg/",
+        "title": "vite能做后端？| void前瞻",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/7581643b7f7ba8bb8a27bb6894aca407a63d6071.jpg",
+        "durationSeconds": 2227,
+        "publishedAt": "2026-03-13T12:34:24.000Z",
+        "status": "unread",
+        "createdAt": "2026-03-13T12:34:24.000Z",
+        "updatedAt": "2026-03-13T12:34:24.000Z",
         "userId": "user-001"
       },
       {
@@ -1163,18 +1151,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV14owszMEg2",
-        "url": "https://www.bilibili.com/video/BV14owszMEg2/",
-        "title": "你可能并不需要买AI会员",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/3f1f7ab6a20e8eb09590488ec40e3f3380380f9e.jpg",
-        "durationSeconds": 297,
-        "publishedAt": "2026-03-11T12:17:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-03-14T02:41:53.000Z",
-        "updatedAt": "2026-03-14T02:41:53.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1J6wJzyEbu",
         "url": "https://www.bilibili.com/video/BV1J6wJzyEbu/",
         "title": "VitePlus快速上手",
@@ -1187,18 +1163,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV1LSwJzBEFg",
-        "url": "https://www.bilibili.com/video/BV1LSwJzBEFg/",
-        "title": "vite能做后端？| void前瞻",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/7581643b7f7ba8bb8a27bb6894aca407a63d6071.jpg",
-        "durationSeconds": 2227,
-        "publishedAt": "2026-03-13T12:34:24.000Z",
-        "status": "unread",
-        "createdAt": "2026-03-13T12:34:24.000Z",
-        "updatedAt": "2026-03-13T12:34:24.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1YqcUzLEDh",
         "url": "https://www.bilibili.com/video/BV1YqcUzLEDh/",
         "title": "kimi vs codex?",
@@ -1208,6 +1172,30 @@
         "status": "unread",
         "createdAt": "2026-03-13T06:20:55.000Z",
         "updatedAt": "2026-03-13T06:20:55.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1cRwTz2EkN",
+        "url": "https://www.bilibili.com/video/BV1cRwTz2EkN/",
+        "title": "为什么NestJS如此固执",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/2ecc51aa41a20bb70c58462f1752bf8317ad3012.jpg",
+        "durationSeconds": 767,
+        "publishedAt": "2026-03-11T12:29:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-03-15T06:25:44.000Z",
+        "updatedAt": "2026-03-15T06:25:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV14owszMEg2",
+        "url": "https://www.bilibili.com/video/BV14owszMEg2/",
+        "title": "你可能并不需要买AI会员",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/3f1f7ab6a20e8eb09590488ec40e3f3380380f9e.jpg",
+        "durationSeconds": 297,
+        "publishedAt": "2026-03-11T12:17:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-03-14T02:41:53.000Z",
+        "updatedAt": "2026-03-14T02:41:53.000Z",
         "userId": "user-001"
       },
       {
@@ -1319,6 +1307,30 @@
         "userId": "user-001"
       },
       {
+        "id": "r_BV1cSZYB3Ejz",
+        "url": "https://www.bilibili.com/video/BV1cSZYB3Ejz/",
+        "title": "为什么AI无法取代开发者(2)",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/958cea9769203f943767d92a5bc50546ab18adbb.jpg",
+        "durationSeconds": 302,
+        "publishedAt": "2026-02-16T18:28:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-02-19T04:02:26.000Z",
+        "updatedAt": "2026-02-19T04:02:26.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV17ef7BFER8",
+        "url": "https://www.bilibili.com/video/BV17ef7BFER8/",
+        "title": "别让加班偷走你的健康",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/a65a3911908ac3b444ddf383fddd9c849f669ac5.jpg",
+        "durationSeconds": 69,
+        "publishedAt": "2026-02-16T17:27:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-02-21T08:52:52.000Z",
+        "updatedAt": "2026-02-21T08:52:52.000Z",
+        "userId": "user-001"
+      },
+      {
         "id": "r_BV1K2f1BREZ4",
         "url": "https://www.bilibili.com/video/BV1K2f1BREZ4/",
         "title": "为什么Next.js离不开Vercel",
@@ -1340,30 +1352,6 @@
         "status": "unread",
         "createdAt": "2026-02-21T09:59:46.000Z",
         "updatedAt": "2026-02-21T09:59:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV17ef7BFER8",
-        "url": "https://www.bilibili.com/video/BV17ef7BFER8/",
-        "title": "别让加班偷走你的健康",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/a65a3911908ac3b444ddf383fddd9c849f669ac5.jpg",
-        "durationSeconds": 69,
-        "publishedAt": "2026-02-16T17:27:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-02-21T08:52:52.000Z",
-        "updatedAt": "2026-02-21T08:52:52.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1cSZYB3Ejz",
-        "url": "https://www.bilibili.com/video/BV1cSZYB3Ejz/",
-        "title": "为什么AI无法取代开发者(2)",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/958cea9769203f943767d92a5bc50546ab18adbb.jpg",
-        "durationSeconds": 302,
-        "publishedAt": "2026-02-16T18:28:00.000Z",
-        "status": "unread",
-        "createdAt": "2026-02-19T04:02:26.000Z",
-        "updatedAt": "2026-02-19T04:02:26.000Z",
         "userId": "user-001"
       },
       {
@@ -1547,6 +1535,18 @@
         "userId": "user-001"
       },
       {
+        "id": "r_BV1SdvxBCEwD",
+        "url": "https://www.bilibili.com/video/BV1SdvxBCEwD/",
+        "title": "Halo致远星 终章",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/8b7c119df2785045a726f5b5660757073f6e3f56.jpg",
+        "durationSeconds": 6642,
+        "publishedAt": "2025-12-29T14:21:28.000Z",
+        "status": "unread",
+        "createdAt": "2025-12-29T14:21:28.000Z",
+        "updatedAt": "2025-12-29T14:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
         "id": "r_BV1ShBCBvEtR",
         "url": "https://www.bilibili.com/video/BV1ShBCBvEtR/",
         "title": "解析Cloudflare Workers CPU性能测试 - 2",
@@ -1556,18 +1556,6 @@
         "status": "unread",
         "createdAt": "2025-12-27T14:12:19.000Z",
         "updatedAt": "2025-12-27T14:12:19.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1zQBaBHEe9",
-        "url": "https://www.bilibili.com/video/BV1zQBaBHEe9/",
-        "title": "解析Cloudflare Workers CPU性能测试 - 1",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/24d5f381f888baf21f938c570d320150e02360c9.jpg",
-        "durationSeconds": 3877,
-        "publishedAt": "2025-12-24T11:07:00.000Z",
-        "status": "unread",
-        "createdAt": "2025-12-26T04:01:23.000Z",
-        "updatedAt": "2025-12-26T04:01:23.000Z",
         "userId": "user-001"
       },
       {
@@ -1583,6 +1571,42 @@
         "userId": "user-001"
       },
       {
+        "id": "r_BV1zQBaBHEe9",
+        "url": "https://www.bilibili.com/video/BV1zQBaBHEe9/",
+        "title": "解析Cloudflare Workers CPU性能测试 - 1",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/24d5f381f888baf21f938c570d320150e02360c9.jpg",
+        "durationSeconds": 3877,
+        "publishedAt": "2025-12-24T11:07:00.000Z",
+        "status": "unread",
+        "createdAt": "2025-12-26T04:01:23.000Z",
+        "updatedAt": "2025-12-26T04:01:23.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV17iBHBQEgY",
+        "url": "https://www.bilibili.com/video/BV17iBHBQEgY/",
+        "title": "Halo致远星 02",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/7cb8f14eed5679da44f8e4efef1fa5b612898163.jpg",
+        "durationSeconds": 7087,
+        "publishedAt": "2025-12-22T01:05:55.000Z",
+        "status": "unread",
+        "createdAt": "2025-12-22T01:05:55.000Z",
+        "updatedAt": "2025-12-22T01:05:55.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1TvqqByE1T",
+        "url": "https://www.bilibili.com/video/BV1TvqqByE1T/",
+        "title": "Halo致远星 01",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/fb660f712477b2ae50e228e4b1dd1b589131a961.jpg",
+        "durationSeconds": 3454,
+        "publishedAt": "2025-12-20T05:54:33.000Z",
+        "status": "unread",
+        "createdAt": "2025-12-20T05:54:33.000Z",
+        "updatedAt": "2025-12-20T05:54:33.000Z",
+        "userId": "user-001"
+      },
+      {
         "id": "r_BV1dEqqBxEWV",
         "url": "https://www.bilibili.com/video/BV1dEqqBxEWV/",
         "title": "TanStack的开源故事",
@@ -1595,18 +1619,6 @@
         "userId": "user-001"
       },
       {
-        "id": "r_BV16FqHBpEUy",
-        "url": "https://www.bilibili.com/video/BV16FqHBpEUy/",
-        "title": "Spring竟然不如TypeScript后端框架",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/757734582044b954efab8afa8ac02d33721731c9.jpg",
-        "durationSeconds": 205,
-        "publishedAt": "2025-12-17T12:03:00.000Z",
-        "status": "unread",
-        "createdAt": "2025-12-18T06:28:09.000Z",
-        "updatedAt": "2025-12-18T06:28:09.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "r_BV1koqnBsEWR",
         "url": "https://www.bilibili.com/video/BV1koqnBsEWR/",
         "title": "Next与Bun｜NextConf2025",
@@ -1616,6 +1628,18 @@
         "status": "unread",
         "createdAt": "2025-12-18T06:25:05.000Z",
         "updatedAt": "2025-12-18T06:25:05.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV16FqHBpEUy",
+        "url": "https://www.bilibili.com/video/BV16FqHBpEUy/",
+        "title": "Spring竟然不如TypeScript后端框架",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/757734582044b954efab8afa8ac02d33721731c9.jpg",
+        "durationSeconds": 205,
+        "publishedAt": "2025-12-17T12:03:00.000Z",
+        "status": "unread",
+        "createdAt": "2025-12-18T06:28:09.000Z",
+        "updatedAt": "2025-12-18T06:28:09.000Z",
         "userId": "user-001"
       },
       {
@@ -2171,6 +2195,18 @@
         "userId": "user-001"
       },
       {
+        "id": "r_BV1P2NPedEzB",
+        "url": "https://www.bilibili.com/video/BV1P2NPedEzB/",
+        "title": "丝血反杀",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/f8f353e743b195476494d5fffec0dbb764ab3b14.jpg",
+        "durationSeconds": 44,
+        "publishedAt": "2025-02-07T15:27:57.000Z",
+        "status": "unread",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "updatedAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
         "id": "r_BV1D72WYrE8R",
         "url": "https://www.bilibili.com/video/BV1D72WYrE8R/",
         "title": "Optimizing Javascript for fun and for profit-part2",
@@ -2331,8 +2367,8 @@
         "id": "t_clip",
         "name": "Clip",
         "tagTypeId": "topic",
-        "createdAt": "2025-12-18T06:28:09.000Z",
-        "updatedAt": "2025-12-18T06:28:09.000Z",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "updatedAt": "2025-02-07T15:27:57.000Z",
         "userId": "user-001"
       },
       {
@@ -2795,8 +2831,16 @@
         "id": "t_game",
         "name": "Game",
         "tagTypeId": "topic",
-        "createdAt": "2025-02-07T20:42:43.000Z",
-        "updatedAt": "2025-02-07T20:42:43.000Z",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "updatedAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_darksouls",
+        "name": "DarkSouls",
+        "tagTypeId": "topic",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "updatedAt": "2025-02-07T15:27:57.000Z",
         "userId": "user-001"
       }
     ],
@@ -2955,54 +2999,6 @@
         "resourceId": "r_BV1dYua6GEb7",
         "tagId": "t_security",
         "createdAt": "2026-08-10T18:22:33.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_video",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_bilibili",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_hdalexjohn",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_livestream",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_aiincident",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_clip",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_ai",
-        "createdAt": "2026-12-04T05:09:46.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1drkWzDEPt",
-        "tagId": "t_security",
-        "createdAt": "2026-12-04T05:09:46.000Z",
         "userId": "user-001"
       },
       {
@@ -10413,6 +10409,138 @@
         "resourceId": "r_BV1KkNPebEEg",
         "tagId": "t_game",
         "createdAt": "2025-02-07T20:42:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1SdvxBCEwD",
+        "tagId": "t_video",
+        "createdAt": "2025-12-29T14:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1SdvxBCEwD",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-29T14:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1SdvxBCEwD",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-12-29T14:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1SdvxBCEwD",
+        "tagId": "t_livestream",
+        "createdAt": "2025-12-29T14:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1SdvxBCEwD",
+        "tagId": "t_game",
+        "createdAt": "2025-12-29T14:21:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV17iBHBQEgY",
+        "tagId": "t_video",
+        "createdAt": "2025-12-22T01:05:55.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV17iBHBQEgY",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-22T01:05:55.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV17iBHBQEgY",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-12-22T01:05:55.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV17iBHBQEgY",
+        "tagId": "t_livestream",
+        "createdAt": "2025-12-22T01:05:55.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV17iBHBQEgY",
+        "tagId": "t_game",
+        "createdAt": "2025-12-22T01:05:55.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TvqqByE1T",
+        "tagId": "t_video",
+        "createdAt": "2025-12-20T05:54:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TvqqByE1T",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-12-20T05:54:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TvqqByE1T",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-12-20T05:54:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TvqqByE1T",
+        "tagId": "t_livestream",
+        "createdAt": "2025-12-20T05:54:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TvqqByE1T",
+        "tagId": "t_game",
+        "createdAt": "2025-12-20T05:54:33.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1P2NPedEzB",
+        "tagId": "t_video",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1P2NPedEzB",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1P2NPedEzB",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1P2NPedEzB",
+        "tagId": "t_livestream",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1P2NPedEzB",
+        "tagId": "t_game",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1P2NPedEzB",
+        "tagId": "t_darksouls",
+        "createdAt": "2025-02-07T15:27:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1P2NPedEzB",
+        "tagId": "t_clip",
+        "createdAt": "2025-02-07T15:27:57.000Z",
         "userId": "user-001"
       }
     ],
