@@ -1,5 +1,5 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "tables": {
     "users": [
       {
@@ -16,6 +16,7 @@
         "title": "释放 OpenAI ChatGPT 的力量：循序渐进的集成指南",
         "coverUrl": "https://i0.hdslb.com/bfs/archive/c6208806117fadf8e04817a7c7ad01c8f28c1313.jpg",
         "durationSeconds": 529,
+        "publishedAt": "2023-11-01T08:32:33.000Z",
         "status": "unread",
         "createdAt": "2023-11-01T08:32:33.000Z",
         "updatedAt": "2023-11-01T08:32:33.000Z",
@@ -27,6 +28,7 @@
         "title": "真的变天了！20 分钟教你搭好 Clawdbot",
         "coverUrl": "https://i0.hdslb.com/bfs/archive/d45198c20e791e10772d8a9200fd4cc14f52ba3f.jpg",
         "durationSeconds": 1209,
+        "publishedAt": "2026-01-27T03:24:04.000Z",
         "status": "unread",
         "createdAt": "2026-01-27T03:24:04.000Z",
         "updatedAt": "2026-01-27T03:24:04.000Z",
@@ -38,6 +40,7 @@
         "title": "Web 与 AI：意图导向的下一代 Web",
         "coverUrl": "https://i2.hdslb.com/bfs/archive/fd4983e9f8c725d5b0017ae219731a5d1b92f076.jpg",
         "durationSeconds": 15787,
+        "publishedAt": "2026-04-22T13:56:20.000Z",
         "status": "unread",
         "createdAt": "2026-04-22T13:56:20.000Z",
         "updatedAt": "2026-04-22T13:56:20.000Z",

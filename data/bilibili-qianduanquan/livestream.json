@@ -1,5 +1,5 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "tables": {
     "users": [
       {
@@ -16,6 +16,7 @@
         "title": "Web 与 AI：意图导向的下一代 Web",
         "coverUrl": "https://i2.hdslb.com/bfs/archive/fd4983e9f8c725d5b0017ae219731a5d1b92f076.jpg",
         "durationSeconds": 15787,
+        "publishedAt": "2026-04-22T13:56:20.000Z",
         "status": "unread",
         "createdAt": "2026-04-22T13:56:20.000Z",
         "updatedAt": "2026-04-22T13:56:20.000Z",
@@ -27,6 +28,7 @@
         "title": "【直播回放】Hax聊2022年JS有哪些更新",
         "coverUrl": "https://i1.hdslb.com/bfs/archive/f65ab90c0bebcfa5d8640767e8a663438118b433.jpg",
         "durationSeconds": 8560,
+        "publishedAt": "2023-02-05T03:17:24.000Z",
         "status": "unread",
         "createdAt": "2023-02-05T03:17:24.000Z",
         "updatedAt": "2023-02-05T03:17:24.000Z",
@@ -38,6 +40,7 @@
         "title": "【直播回看】Vue 的进化历程 - 尤雨溪",
         "coverUrl": "https://i0.hdslb.com/bfs/archive/0861334259c419f88ab34bfaf38e5bdeb8b64c9f.jpg",
         "durationSeconds": 2514,
+        "publishedAt": "2022-12-10T11:50:46.000Z",
         "status": "unread",
         "createdAt": "2022-12-10T11:50:46.000Z",
         "updatedAt": "2022-12-10T11:50:46.000Z",
@@ -49,6 +52,7 @@
         "title": "供应链攻击与 Secure ECMAScript",
         "coverUrl": "https://i2.hdslb.com/bfs/archive/91d4851c67d88dee324c3c172c39a5ac52a89eac.jpg",
         "durationSeconds": 9546,
+        "publishedAt": "2022-05-28T20:35:39.000Z",
         "status": "unread",
         "createdAt": "2022-05-28T20:35:39.000Z",
         "updatedAt": "2022-05-28T20:35:39.000Z",
