@@ -1,0 +1,246 @@
+{
+  "version": "0.0.5",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_BV1TY4y1p783",
+        "url": "https://www.bilibili.com/video/BV1TY4y1p783/",
+        "title": "我看你Vue写的挺好的，10K五险一金考虑一下 | 不吃盒饭15K可以吗 【程序员模拟面试antfu】",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/95a0fdbc16d11eb0ceef46f3e4cc03769074f997.jpg",
+        "durationSeconds": 6212,
+        "status": "unread",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1KS4y1A7hS",
+        "url": "https://www.bilibili.com/video/BV1KS4y1A7hS/",
+        "title": "TS 体操 TwoSum｜程序员技术二面模拟【Anthony Fu x Herrington】",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/f25fbccf3fd46cdf6574aacfdcfd365b337c9af3.jpg",
+        "durationSeconds": 4644,
+        "status": "unread",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "updatedAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_antfu",
+        "name": "antfu",
+        "tagTypeId": "people",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_winter",
+        "name": "Winter",
+        "tagTypeId": "people",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_interview",
+        "name": "Interview",
+        "tagTypeId": "topic",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vue",
+        "name": "Vue",
+        "tagTypeId": "topic",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_performance",
+        "name": "Performance",
+        "tagTypeId": "topic",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "updatedAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_herringtondarkholme",
+        "name": "HerringtonDarkholme",
+        "tagTypeId": "people",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "updatedAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_typescript",
+        "name": "TypeScript",
+        "tagTypeId": "topic",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "updatedAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_BV1TY4y1p783",
+        "tagId": "t_video",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TY4y1p783",
+        "tagId": "t_bilibili",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TY4y1p783",
+        "tagId": "t_antfu",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TY4y1p783",
+        "tagId": "t_winter",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TY4y1p783",
+        "tagId": "t_interview",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TY4y1p783",
+        "tagId": "t_vue",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1TY4y1p783",
+        "tagId": "t_performance",
+        "createdAt": "2022-04-15T02:31:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1KS4y1A7hS",
+        "tagId": "t_video",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1KS4y1A7hS",
+        "tagId": "t_bilibili",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1KS4y1A7hS",
+        "tagId": "t_antfu",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1KS4y1A7hS",
+        "tagId": "t_herringtondarkholme",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1KS4y1A7hS",
+        "tagId": "t_interview",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1KS4y1A7hS",
+        "tagId": "t_typescript",
+        "createdAt": "2022-04-18T11:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}

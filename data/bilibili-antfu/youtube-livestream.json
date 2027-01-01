@@ -1,0 +1,344 @@
+{
+  "version": "0.0.5",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_BV1bT41157uW",
+        "url": "https://www.bilibili.com/video/BV1bT41157uW/",
+        "title": "【Anthony Fu】时区规划器 第一期｜油管直播【英文】",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/85011debfa4fa992a6ca1e51c481060b8ab01eca.jpg",
+        "durationSeconds": 7900,
+        "status": "unread",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "updatedAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1eB4y1S7Mp",
+        "url": "https://www.bilibili.com/video/BV1eB4y1S7Mp/",
+        "title": "【Anthony Fu】时区规划器 第二期｜油管直播【英文】",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/4619737f42825c192e129375cb116d31d2b88405.jpg",
+        "durationSeconds": 7427,
+        "status": "unread",
+        "createdAt": "2022-06-18T13:01:42.000Z",
+        "updatedAt": "2022-06-18T13:01:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1Vg411X7hq",
+        "url": "https://www.bilibili.com/video/BV1Vg411X7hq/",
+        "title": "【Anthony Fu】Ask me anything | 油管直播【英文】",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/16abf5128543b51a37ae3237a3d5ef2030c98038.jpg",
+        "durationSeconds": 5275,
+        "status": "unread",
+        "createdAt": "2022-06-24T03:00:00.000Z",
+        "updatedAt": "2022-06-24T03:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_BV1Js4y177xm",
+        "url": "https://www.bilibili.com/video/BV1Js4y177xm/",
+        "title": "【Anthony Fu】Developer Experience with Nuxt 演讲录像 - Vue Amsterdam 2023【英文】",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/a4796c4cc9dd3fd724b45f4ff89eba69e5fe4045.jpg",
+        "durationSeconds": 1450,
+        "status": "unread",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "updatedAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "updatedAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "updatedAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_antfu",
+        "name": "antfu",
+        "tagTypeId": "people",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "updatedAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_livestream",
+        "name": "Livestream",
+        "tagTypeId": "topic",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "updatedAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_tooling",
+        "name": "Tooling",
+        "tagTypeId": "topic",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "updatedAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_ama",
+        "name": "AMA",
+        "tagTypeId": "topic",
+        "createdAt": "2022-06-24T03:00:00.000Z",
+        "updatedAt": "2022-06-24T03:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_talk",
+        "name": "Talk",
+        "tagTypeId": "topic",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "updatedAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_nuxt",
+        "name": "Nuxt",
+        "tagTypeId": "topic",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "updatedAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_dx",
+        "name": "DX",
+        "tagTypeId": "topic",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "updatedAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_devtools",
+        "name": "DevTools",
+        "tagTypeId": "topic",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "updatedAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vueamsterdam2023",
+        "name": "VueAmsterdam2023",
+        "tagTypeId": "topic",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "updatedAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_BV1bT41157uW",
+        "tagId": "t_video",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1bT41157uW",
+        "tagId": "t_bilibili",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1bT41157uW",
+        "tagId": "t_antfu",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1bT41157uW",
+        "tagId": "t_livestream",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1bT41157uW",
+        "tagId": "t_tooling",
+        "createdAt": "2022-06-11T23:50:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1eB4y1S7Mp",
+        "tagId": "t_video",
+        "createdAt": "2022-06-18T13:01:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1eB4y1S7Mp",
+        "tagId": "t_bilibili",
+        "createdAt": "2022-06-18T13:01:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1eB4y1S7Mp",
+        "tagId": "t_antfu",
+        "createdAt": "2022-06-18T13:01:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1eB4y1S7Mp",
+        "tagId": "t_livestream",
+        "createdAt": "2022-06-18T13:01:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1eB4y1S7Mp",
+        "tagId": "t_tooling",
+        "createdAt": "2022-06-18T13:01:42.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Vg411X7hq",
+        "tagId": "t_video",
+        "createdAt": "2022-06-24T03:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Vg411X7hq",
+        "tagId": "t_bilibili",
+        "createdAt": "2022-06-24T03:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Vg411X7hq",
+        "tagId": "t_antfu",
+        "createdAt": "2022-06-24T03:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Vg411X7hq",
+        "tagId": "t_livestream",
+        "createdAt": "2022-06-24T03:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Vg411X7hq",
+        "tagId": "t_ama",
+        "createdAt": "2022-06-24T03:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_video",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_bilibili",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_antfu",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_talk",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_nuxt",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_dx",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_devtools",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1Js4y177xm",
+        "tagId": "t_vueamsterdam2023",
+        "createdAt": "2023-03-02T00:52:57.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}
