@@ -1,0 +1,786 @@
+{
+  "version": "0.0.6",
+  "tables": {
+    "users": [
+      {
+        "id": "user-001",
+        "name": "Oswin",
+        "age": 22,
+        "email": "oswin@example.com"
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_rust_ai_agent",
+        "url": "https://www.bilibili.com/video/BV1qHEQ6RERo/",
+        "title": "使用 Rust 开发 AI Agent（已完结）",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/a0e9170794b40b04d9677f0645fd66e681465cfd.jpg",
+        "durationSeconds": 31761,
+        "publishedAt": "2026-06-10T06:00:43.000Z",
+        "status": "unread",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "updatedAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_moonbit_ai_agent",
+        "url": "https://www.bilibili.com/video/BV1oTtG6PEZH/",
+        "title": "MoonBit 构建 AI Agent",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/9e85714faf96bcf641698f3385393657668159f7.jpg",
+        "durationSeconds": 3337,
+        "publishedAt": "2026-09-01T10:30:00.000Z",
+        "status": "unread",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "updatedAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_moonbit_quickstart",
+        "url": "https://www.bilibili.com/video/BV1v6NX6WECd/",
+        "title": "MoonBit（月兔）快速入门",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/694f09f7e73f6f0b3b1d7da562fc26c163061acf.jpg",
+        "durationSeconds": 8005,
+        "publishedAt": "2026-07-14T10:36:48.000Z",
+        "status": "unread",
+        "createdAt": "2026-07-14T10:36:48.000Z",
+        "updatedAt": "2026-07-14T10:36:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_async_rust",
+        "url": "https://www.bilibili.com/video/BV1BE4jzbEzd/",
+        "title": "Async Rust（Rust 异步编程）",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/583d8647e031da730922847eac4c7eebf77b4361.jpg",
+        "durationSeconds": 11243,
+        "publishedAt": "2025-10-10T00:27:54.000Z",
+        "status": "unread",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "updatedAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_rust_multithreading",
+        "url": "https://www.bilibili.com/video/BV1mkgizdEEb/",
+        "title": "Rust 多线程",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/e38b2b1c8e264e8c9f391384972401bb0166dd24.jpg",
+        "durationSeconds": 8903,
+        "publishedAt": "2025-07-21T03:56:16.000Z",
+        "status": "unread",
+        "createdAt": "2025-07-21T03:56:16.000Z",
+        "updatedAt": "2025-07-21T03:56:16.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_data_analysis",
+        "url": "https://www.bilibili.com/video/BV1mPgPzaESu/",
+        "title": "人人都能学会的--数据分析",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/292a4cb121930b33530e1b02239e6a2708a3c854.jpg",
+        "durationSeconds": 6023,
+        "publishedAt": "2025-07-17T10:07:31.000Z",
+        "status": "unread",
+        "createdAt": "2025-07-17T10:07:31.000Z",
+        "updatedAt": "2025-07-17T10:07:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_rust_inventory",
+        "url": "https://www.bilibili.com/video/BV1ChTtznEJg/",
+        "title": "Rust 编程小实战：库房盘点（破产版）",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/d9667a2c1f46b293f1dfb0000561ba30f6330b64.jpg",
+        "durationSeconds": 1032,
+        "publishedAt": "2025-06-05T11:32:47.000Z",
+        "status": "unread",
+        "createdAt": "2025-06-05T11:32:47.000Z",
+        "updatedAt": "2025-06-05T11:32:47.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_rust_mt_practice",
+        "url": "https://www.bilibili.com/video/BV1Ao7bzUEEp/",
+        "title": "Rust 初级多线程小实战",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/56df8328d55923c143123b28fde1b9829e68545b.jpg",
+        "durationSeconds": 1565,
+        "publishedAt": "2025-06-03T07:38:15.000Z",
+        "status": "unread",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "updatedAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_rust_movie_cli",
+        "url": "https://www.bilibili.com/video/BV1spJVzCEv8/",
+        "title": "Rust实战：电影信息维护-命令行版",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/4cad3caaa2c5ee2de94264e37fda2fc094985bbc.jpg",
+        "durationSeconds": 5067,
+        "publishedAt": "2025-05-18T13:13:31.000Z",
+        "status": "unread",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "updatedAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_rust_course_2025",
+        "url": "https://www.bilibili.com/video/BV1m1sreSEoh/",
+        "title": "Rust 编程语言教程 & RustRover（2025录制）",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/f88e3a292d97bb7159f1304f2452d214aad71357.jpg",
+        "durationSeconds": 60139,
+        "publishedAt": "2024-09-25T08:48:04.000Z",
+        "status": "unread",
+        "createdAt": "2024-09-25T08:48:04.000Z",
+        "updatedAt": "2024-09-25T08:48:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_powerbi_intro",
+        "url": "https://www.bilibili.com/video/BV1X44y1w7dx/",
+        "title": "Power BI 入门教程 -- 创建第一份报表",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/e1eae6ac3bbc08c30ccd5e256a6868876a45eb75.jpg",
+        "durationSeconds": 3606,
+        "publishedAt": "2023-08-06T07:18:41.000Z",
+        "status": "unread",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "updatedAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_rust_lang",
+        "url": "https://www.bilibili.com/video/BV1hp4y1k7SV/",
+        "title": "Rust 语言",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/3bcd51d8e8035931e282079a7a256ec7e1e8e80d.jpg",
+        "durationSeconds": 43777,
+        "publishedAt": "2020-10-21T12:59:36.000Z",
+        "status": "unread",
+        "createdAt": "2020-10-21T12:59:36.000Z",
+        "updatedAt": "2020-10-21T12:59:36.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "r_go_lang",
+        "url": "https://www.bilibili.com/video/BV1fD4y1m7TD/",
+        "title": "Go 语言",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/4379bf8ab616acbeb8b3ac54cf6c2ae62ef850eb.jpg",
+        "durationSeconds": 43432,
+        "publishedAt": "2020-08-01T04:22:00.000Z",
+        "status": "unread",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "updatedAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceRelations": [],
+    "tagTypes": [
+      {
+        "id": "people",
+        "name": "People",
+        "prefix": "@",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "topic",
+        "name": "Topic",
+        "prefix": "#",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "format",
+        "name": "Format",
+        "prefix": ".",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "source",
+        "name": "Source",
+        "prefix": ":",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tags": [
+      {
+        "id": "t_video",
+        "name": "Video",
+        "tagTypeId": "format",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "updatedAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bilibili",
+        "name": "Bilibili",
+        "tagTypeId": "source",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "updatedAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_软件工艺师",
+        "name": "软件工艺师",
+        "tagTypeId": "people",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "updatedAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_course",
+        "name": "Course",
+        "tagTypeId": "topic",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "updatedAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_rust",
+        "name": "Rust",
+        "tagTypeId": "topic",
+        "createdAt": "2020-10-21T12:59:36.000Z",
+        "updatedAt": "2020-10-21T12:59:36.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_ai",
+        "name": "AI",
+        "tagTypeId": "topic",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "updatedAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_agent",
+        "name": "Agent",
+        "tagTypeId": "topic",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "updatedAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_moonbit",
+        "name": "MoonBit",
+        "tagTypeId": "topic",
+        "createdAt": "2026-07-14T10:36:48.000Z",
+        "updatedAt": "2026-07-14T10:36:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_async",
+        "name": "Async",
+        "tagTypeId": "topic",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "updatedAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_concurrency",
+        "name": "Concurrency",
+        "tagTypeId": "topic",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "updatedAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_dataanalysis",
+        "name": "DataAnalysis",
+        "tagTypeId": "topic",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "updatedAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_cli",
+        "name": "CLI",
+        "tagTypeId": "topic",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "updatedAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_powerbi",
+        "name": "PowerBI",
+        "tagTypeId": "topic",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "updatedAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_go",
+        "name": "Go",
+        "tagTypeId": "topic",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "updatedAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "resourceTags": [
+      {
+        "resourceId": "r_rust_ai_agent",
+        "tagId": "t_video",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_ai_agent",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_ai_agent",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_ai_agent",
+        "tagId": "t_course",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_ai_agent",
+        "tagId": "t_rust",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_ai_agent",
+        "tagId": "t_ai",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_ai_agent",
+        "tagId": "t_agent",
+        "createdAt": "2026-06-10T06:00:43.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_ai_agent",
+        "tagId": "t_video",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_ai_agent",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_ai_agent",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_ai_agent",
+        "tagId": "t_course",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_ai_agent",
+        "tagId": "t_moonbit",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_ai_agent",
+        "tagId": "t_ai",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_ai_agent",
+        "tagId": "t_agent",
+        "createdAt": "2026-09-01T10:30:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_quickstart",
+        "tagId": "t_video",
+        "createdAt": "2026-07-14T10:36:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_quickstart",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-07-14T10:36:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_quickstart",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2026-07-14T10:36:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_quickstart",
+        "tagId": "t_course",
+        "createdAt": "2026-07-14T10:36:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_moonbit_quickstart",
+        "tagId": "t_moonbit",
+        "createdAt": "2026-07-14T10:36:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_async_rust",
+        "tagId": "t_video",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_async_rust",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_async_rust",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_async_rust",
+        "tagId": "t_course",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_async_rust",
+        "tagId": "t_rust",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_async_rust",
+        "tagId": "t_async",
+        "createdAt": "2025-10-10T00:27:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_multithreading",
+        "tagId": "t_video",
+        "createdAt": "2025-07-21T03:56:16.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_multithreading",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-07-21T03:56:16.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_multithreading",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2025-07-21T03:56:16.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_multithreading",
+        "tagId": "t_course",
+        "createdAt": "2025-07-21T03:56:16.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_multithreading",
+        "tagId": "t_rust",
+        "createdAt": "2025-07-21T03:56:16.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_multithreading",
+        "tagId": "t_concurrency",
+        "createdAt": "2025-07-21T03:56:16.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_data_analysis",
+        "tagId": "t_video",
+        "createdAt": "2025-07-17T10:07:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_data_analysis",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-07-17T10:07:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_data_analysis",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2025-07-17T10:07:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_data_analysis",
+        "tagId": "t_course",
+        "createdAt": "2025-07-17T10:07:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_data_analysis",
+        "tagId": "t_dataanalysis",
+        "createdAt": "2025-07-17T10:07:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_inventory",
+        "tagId": "t_video",
+        "createdAt": "2025-06-05T11:32:47.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_inventory",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-06-05T11:32:47.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_inventory",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2025-06-05T11:32:47.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_inventory",
+        "tagId": "t_course",
+        "createdAt": "2025-06-05T11:32:47.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_inventory",
+        "tagId": "t_rust",
+        "createdAt": "2025-06-05T11:32:47.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_mt_practice",
+        "tagId": "t_video",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_mt_practice",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_mt_practice",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_mt_practice",
+        "tagId": "t_course",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_mt_practice",
+        "tagId": "t_rust",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_mt_practice",
+        "tagId": "t_concurrency",
+        "createdAt": "2025-06-03T07:38:15.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_movie_cli",
+        "tagId": "t_video",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_movie_cli",
+        "tagId": "t_bilibili",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_movie_cli",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_movie_cli",
+        "tagId": "t_course",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_movie_cli",
+        "tagId": "t_rust",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_movie_cli",
+        "tagId": "t_cli",
+        "createdAt": "2025-05-18T13:13:31.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_course_2025",
+        "tagId": "t_video",
+        "createdAt": "2024-09-25T08:48:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_course_2025",
+        "tagId": "t_bilibili",
+        "createdAt": "2024-09-25T08:48:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_course_2025",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2024-09-25T08:48:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_course_2025",
+        "tagId": "t_course",
+        "createdAt": "2024-09-25T08:48:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_course_2025",
+        "tagId": "t_rust",
+        "createdAt": "2024-09-25T08:48:04.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_powerbi_intro",
+        "tagId": "t_video",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_powerbi_intro",
+        "tagId": "t_bilibili",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_powerbi_intro",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_powerbi_intro",
+        "tagId": "t_course",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_powerbi_intro",
+        "tagId": "t_powerbi",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_powerbi_intro",
+        "tagId": "t_dataanalysis",
+        "createdAt": "2023-08-06T07:18:41.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_lang",
+        "tagId": "t_video",
+        "createdAt": "2020-10-21T12:59:36.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_lang",
+        "tagId": "t_bilibili",
+        "createdAt": "2020-10-21T12:59:36.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_lang",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2020-10-21T12:59:36.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_lang",
+        "tagId": "t_course",
+        "createdAt": "2020-10-21T12:59:36.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rust_lang",
+        "tagId": "t_rust",
+        "createdAt": "2020-10-21T12:59:36.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_go_lang",
+        "tagId": "t_video",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_go_lang",
+        "tagId": "t_bilibili",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_go_lang",
+        "tagId": "t_软件工艺师",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_go_lang",
+        "tagId": "t_course",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_go_lang",
+        "tagId": "t_go",
+        "createdAt": "2020-08-01T04:22:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "tagUrlRules": [
+      {
+        "id": "tur_bilibili",
+        "tagId": "t_bilibili",
+        "domain": "bilibili.com",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "tur_b23",
+        "tagId": "t_bilibili",
+        "domain": "b23.tv",
+        "createdAt": "2026-08-30T04:00:00.000Z",
+        "updatedAt": "2026-08-30T04:00:00.000Z",
+        "userId": "user-001"
+      }
+    ],
+    "notes": [],
+    "resourceSessions": []
+  }
+}
