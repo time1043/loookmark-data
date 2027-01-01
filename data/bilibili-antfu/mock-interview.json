@@ -1,5 +1,5 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "tables": {
     "users": [
       {
@@ -16,6 +16,7 @@
         "title": "我看你Vue写的挺好的，10K五险一金考虑一下 | 不吃盒饭15K可以吗 【程序员模拟面试antfu】",
         "coverUrl": "https://i1.hdslb.com/bfs/archive/95a0fdbc16d11eb0ceef46f3e4cc03769074f997.jpg",
         "durationSeconds": 6212,
+        "publishedAt": "2022-04-15T02:31:50.000Z",
         "status": "unread",
         "createdAt": "2022-04-15T02:31:50.000Z",
         "updatedAt": "2022-04-15T02:31:50.000Z",
@@ -27,6 +28,7 @@
         "title": "TS 体操 TwoSum｜程序员技术二面模拟【Anthony Fu x Herrington】",
         "coverUrl": "https://i1.hdslb.com/bfs/archive/f25fbccf3fd46cdf6574aacfdcfd365b337c9af3.jpg",
         "durationSeconds": 4644,
+        "publishedAt": "2022-04-18T11:00:00.000Z",
         "status": "unread",
         "createdAt": "2022-04-18T11:00:00.000Z",
         "updatedAt": "2022-04-18T11:00:00.000Z",

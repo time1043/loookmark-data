@@ -1,5 +1,5 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "tables": {
     "users": [
       {
@@ -16,6 +16,7 @@
         "title": "【Anthony Fu】时区规划器 第一期｜油管直播【英文】",
         "coverUrl": "https://i2.hdslb.com/bfs/archive/85011debfa4fa992a6ca1e51c481060b8ab01eca.jpg",
         "durationSeconds": 7900,
+        "publishedAt": "2022-06-11T23:50:40.000Z",
         "status": "unread",
         "createdAt": "2022-06-11T23:50:40.000Z",
         "updatedAt": "2022-06-11T23:50:40.000Z",
@@ -27,6 +28,7 @@
         "title": "【Anthony Fu】时区规划器 第二期｜油管直播【英文】",
         "coverUrl": "https://i0.hdslb.com/bfs/archive/4619737f42825c192e129375cb116d31d2b88405.jpg",
         "durationSeconds": 7427,
+        "publishedAt": "2022-06-18T13:01:42.000Z",
         "status": "unread",
         "createdAt": "2022-06-18T13:01:42.000Z",
         "updatedAt": "2022-06-18T13:01:42.000Z",
@@ -38,6 +40,7 @@
         "title": "【Anthony Fu】Ask me anything | 油管直播【英文】",
         "coverUrl": "https://i0.hdslb.com/bfs/archive/16abf5128543b51a37ae3237a3d5ef2030c98038.jpg",
         "durationSeconds": 5275,
+        "publishedAt": "2022-06-24T03:00:00.000Z",
         "status": "unread",
         "createdAt": "2022-06-24T03:00:00.000Z",
         "updatedAt": "2022-06-24T03:00:00.000Z",
@@ -49,6 +52,7 @@
         "title": "【Anthony Fu】Developer Experience with Nuxt 演讲录像 - Vue Amsterdam 2023【英文】",
         "coverUrl": "https://i1.hdslb.com/bfs/archive/a4796c4cc9dd3fd724b45f4ff89eba69e5fe4045.jpg",
         "durationSeconds": 1450,
+        "publishedAt": "2023-03-02T00:52:57.000Z",
         "status": "unread",
         "createdAt": "2023-03-02T00:52:57.000Z",
         "updatedAt": "2023-03-02T00:52:57.000Z",

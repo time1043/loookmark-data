@@ -1,5 +1,5 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "tables": {
     "users": [
       {
@@ -16,6 +16,7 @@
         "title": "【Anthony Fu】托尼的开源之路: 集论 - ViteConf 2023【英文】",
         "coverUrl": "https://i0.hdslb.com/bfs/archive/245692fdd048a36328ed0e52836ab52e128599a5.jpg",
         "durationSeconds": 1065,
+        "publishedAt": "2023-10-07T06:55:56.000Z",
         "status": "unread",
         "createdAt": "2023-10-07T06:55:56.000Z",
         "updatedAt": "2023-10-07T06:55:56.000Z",
@@ -27,6 +28,7 @@
         "title": "【Anthony Fu】如何管理开源项目通知【英文】",
         "coverUrl": "https://i1.hdslb.com/bfs/archive/a97cc8228b1dfc874df190d217150dcfdbff632f.jpg",
         "durationSeconds": 1119,
+        "publishedAt": "2023-05-18T08:40:13.000Z",
         "status": "unread",
         "createdAt": "2023-05-18T08:40:13.000Z",
         "updatedAt": "2023-05-18T08:40:13.000Z",
