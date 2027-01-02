@@ -454,6 +454,430 @@
         "createdAt": "2024-07-17T07:06:28.000Z",
         "updatedAt": "2024-07-17T07:06:28.000Z",
         "userId": "user-001"
+      },
+      {
+        "id": "t_aisdk",
+        "name": "AISDK",
+        "tagTypeId": "topic",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "updatedAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_drizzle",
+        "name": "Drizzle",
+        "tagTypeId": "topic",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "updatedAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vite",
+        "name": "Vite",
+        "tagTypeId": "topic",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "updatedAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_reactrouter",
+        "name": "ReactRouter",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_ahooks",
+        "name": "ahooks",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_redux",
+        "name": "Redux",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_primereact",
+        "name": "PrimeReact",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_tailwindcss",
+        "name": "TailwindCSS",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_daisyui",
+        "name": "DaisyUI",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_supabase",
+        "name": "Supabase",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_jotai",
+        "name": "Jotai",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_sonner",
+        "name": "Sonner",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_reacthookform",
+        "name": "ReactHookForm",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "updatedAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_tanstackquery",
+        "name": "TanStackQuery",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_cloudflarepages",
+        "name": "CloudflarePages",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_zod",
+        "name": "Zod",
+        "tagTypeId": "topic",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "updatedAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_swr",
+        "name": "SWR",
+        "tagTypeId": "topic",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "updatedAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_tanstackrouter",
+        "name": "TanStackRouter",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_zustand",
+        "name": "Zustand",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_oxfmt",
+        "name": "oxfmt",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_neon",
+        "name": "Neon",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_neonauth",
+        "name": "NeonAuth",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_blocknote",
+        "name": "BlockNote",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_pwa",
+        "name": "PWA",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_tanstackform",
+        "name": "TanStackForm",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_prettier",
+        "name": "Prettier",
+        "tagTypeId": "topic",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "updatedAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_ssr",
+        "name": "SSR",
+        "tagTypeId": "topic",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "updatedAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_prisma",
+        "name": "Prisma",
+        "tagTypeId": "topic",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "updatedAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_betterauth",
+        "name": "BetterAuth",
+        "tagTypeId": "topic",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "updatedAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_valibot",
+        "name": "Valibot",
+        "tagTypeId": "topic",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "updatedAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_expo",
+        "name": "Expo",
+        "tagTypeId": "topic",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "updatedAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_nativewind",
+        "name": "NativeWind",
+        "tagTypeId": "topic",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "updatedAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_signals",
+        "name": "Signals",
+        "tagTypeId": "topic",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "updatedAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_angularmaterial",
+        "name": "AngularMaterial",
+        "tagTypeId": "topic",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "updatedAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_swc",
+        "name": "SWC",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_mikroorm",
+        "name": "MikroORM",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_fastify",
+        "name": "Fastify",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_swagger",
+        "name": "Swagger",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_openapi",
+        "name": "OpenAPI",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_bruno",
+        "name": "Bruno",
+        "tagTypeId": "topic",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "updatedAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_jwt",
+        "name": "JWT",
+        "tagTypeId": "topic",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "updatedAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_testinglibrary",
+        "name": "TestingLibrary",
+        "tagTypeId": "topic",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "updatedAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_msw",
+        "name": "MSW",
+        "tagTypeId": "topic",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "updatedAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_sequelize",
+        "name": "Sequelize",
+        "tagTypeId": "topic",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "updatedAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_pino",
+        "name": "Pino",
+        "tagTypeId": "topic",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "updatedAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_apifox",
+        "name": "Apifox",
+        "tagTypeId": "topic",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "updatedAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_logdy",
+        "name": "Logdy",
+        "tagTypeId": "topic",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "updatedAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vant",
+        "name": "Vant",
+        "tagTypeId": "topic",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "updatedAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vuerouter",
+        "name": "VueRouter",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_vueuse",
+        "name": "VueUse",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_pinia",
+        "name": "Pinia",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_primevue",
+        "name": "PrimeVue",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_veevalidate",
+        "name": "VeeValidate",
+        "tagTypeId": "topic",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "updatedAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
       }
     ],
     "resourceTags": [
@@ -1277,6 +1701,486 @@
         "resourceId": "r_angular_2025",
         "tagId": "t_typescript",
         "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_aisdk",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_electron_2026",
+        "tagId": "t_drizzle",
+        "createdAt": "2026-10-11T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2024",
+        "tagId": "t_vite",
+        "createdAt": "2024-03-18T07:15:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_reactrouter",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_ahooks",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_redux",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_primereact",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_tailwindcss",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_daisyui",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_supabase",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_jotai",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_sonner",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_reacthookform",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_tanstackquery",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2024",
+        "tagId": "t_cloudflarepages",
+        "createdAt": "2024-07-20T10:25:48.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_zod",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_ts_2025",
+        "tagId": "t_redux",
+        "createdAt": "2025-02-23T12:19:59.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_vite",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_basic_2026",
+        "tagId": "t_swr",
+        "createdAt": "2026-01-01T06:06:51.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_reactrouter",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_tanstackrouter",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_zustand",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_jotai",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_primereact",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_oxfmt",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_tailwindcss",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_neon",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_neonauth",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_blocknote",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_tanstackquery",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_supabase",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_pwa",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_tanstackform",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_zod",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_react_adv_2026",
+        "tagId": "t_prettier",
+        "createdAt": "2026-04-03T07:09:40.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_ssr",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_prisma",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_betterauth",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_valibot",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nextjs_2026",
+        "tagId": "t_tailwindcss",
+        "createdAt": "2026-06-05T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_expo",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_rn_2026",
+        "tagId": "t_nativewind",
+        "createdAt": "2026-08-20T11:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_signals",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2025",
+        "tagId": "t_angularmaterial",
+        "createdAt": "2025-09-13T10:34:37.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_signals",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_angularmaterial",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_angular_2026",
+        "tagId": "t_aisdk",
+        "createdAt": "2026-07-13T10:00:00.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_swc",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_mikroorm",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_fastify",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_swagger",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_openapi",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_bruno",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_jwt",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nestjs_2026",
+        "tagId": "t_neon",
+        "createdAt": "2026-02-09T09:39:45.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_testinglibrary",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_react_2025",
+        "tagId": "t_msw",
+        "createdAt": "2025-11-17T12:38:56.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_testinglibrary",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vitest_vue_2025",
+        "tagId": "t_msw",
+        "createdAt": "2025-11-17T13:05:54.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_express",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_sequelize",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_pino",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_jwt",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_apifox",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_2025",
+        "tagId": "t_logdy",
+        "createdAt": "2025-03-23T13:07:12.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_express",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_nodejs_ts_2025",
+        "tagId": "t_drizzle",
+        "createdAt": "2025-08-25T14:45:24.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_basic_2024",
+        "tagId": "t_vant",
+        "createdAt": "2023-12-13T12:04:11.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_vuerouter",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_vant",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_vueuse",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_pinia",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_primevue",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_tailwindcss",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_daisyui",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_supabase",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_veevalidate",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_tanstackquery",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_adv_2024",
+        "tagId": "t_cloudflarepages",
+        "createdAt": "2024-07-17T07:06:28.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_vue_ts_2025",
+        "tagId": "t_pinia",
+        "createdAt": "2025-01-15T11:20:52.000Z",
         "userId": "user-001"
       }
     ],
