@@ -23,6 +23,18 @@
         "userId": "user-001"
       },
       {
+        "id": "r_BV1drkWzDEPt",
+        "url": "https://www.bilibili.com/video/BV1drkWzDEPt/",
+        "title": "AI攻破密码学？谣言罢了",
+        "coverUrl": "https://i0.hdslb.com/bfs/archive/501111f07882bd6c7d3e398ad10711f6759b036e.jpg",
+        "durationSeconds": 494,
+        "publishedAt": "2026-12-04T05:09:46.000Z",
+        "status": "unread",
+        "createdAt": "2026-12-04T05:09:46.000Z",
+        "updatedAt": "2026-12-04T05:09:46.000Z",
+        "userId": "user-001"
+      },
+      {
         "id": "r_BV1ufkqz2Exp",
         "url": "https://www.bilibili.com/video/BV1ufkqz2Exp/",
         "title": "Spotify2026年度听歌报告",
@@ -152,42 +164,6 @@
         "status": "unread",
         "createdAt": "2026-01-21T16:14:44.000Z",
         "updatedAt": "2026-01-21T16:14:44.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1SdvxBCEwD",
-        "url": "https://www.bilibili.com/video/BV1SdvxBCEwD/",
-        "title": "Halo致远星 终章",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/8b7c119df2785045a726f5b5660757073f6e3f56.jpg",
-        "durationSeconds": 6642,
-        "publishedAt": "2025-12-29T14:21:28.000Z",
-        "status": "unread",
-        "createdAt": "2025-12-29T14:21:28.000Z",
-        "updatedAt": "2025-12-29T14:21:28.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV17iBHBQEgY",
-        "url": "https://www.bilibili.com/video/BV17iBHBQEgY/",
-        "title": "Halo致远星 02",
-        "coverUrl": "https://i1.hdslb.com/bfs/archive/7cb8f14eed5679da44f8e4efef1fa5b612898163.jpg",
-        "durationSeconds": 7087,
-        "publishedAt": "2025-12-22T01:05:55.000Z",
-        "status": "unread",
-        "createdAt": "2025-12-22T01:05:55.000Z",
-        "updatedAt": "2025-12-22T01:05:55.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1TvqqByE1T",
-        "url": "https://www.bilibili.com/video/BV1TvqqByE1T/",
-        "title": "Halo致远星 01",
-        "coverUrl": "https://i2.hdslb.com/bfs/archive/fb660f712477b2ae50e228e4b1dd1b589131a961.jpg",
-        "durationSeconds": 3454,
-        "publishedAt": "2025-12-20T05:54:33.000Z",
-        "status": "unread",
-        "createdAt": "2025-12-20T05:54:33.000Z",
-        "updatedAt": "2025-12-20T05:54:33.000Z",
         "userId": "user-001"
       },
       {
@@ -344,18 +320,6 @@
         "status": "unread",
         "createdAt": "2025-02-09T08:45:00.000Z",
         "updatedAt": "2025-02-09T08:45:00.000Z",
-        "userId": "user-001"
-      },
-      {
-        "id": "r_BV1P2NPedEzB",
-        "url": "https://www.bilibili.com/video/BV1P2NPedEzB/",
-        "title": "丝血反杀",
-        "coverUrl": "https://i0.hdslb.com/bfs/archive/f8f353e743b195476494d5fffec0dbb764ab3b14.jpg",
-        "durationSeconds": 44,
-        "publishedAt": "2025-02-07T15:27:57.000Z",
-        "status": "unread",
-        "createdAt": "2025-02-07T15:27:57.000Z",
-        "updatedAt": "2025-02-07T15:27:57.000Z",
         "userId": "user-001"
       },
       {
@@ -1628,14 +1592,6 @@
         "userId": "user-001"
       },
       {
-        "id": "t_darksouls",
-        "name": "DarkSouls",
-        "tagTypeId": "topic",
-        "createdAt": "2025-02-07T15:27:57.000Z",
-        "updatedAt": "2025-02-07T15:27:57.000Z",
-        "userId": "user-001"
-      },
-      {
         "id": "t_career",
         "name": "Career",
         "tagTypeId": "topic",
@@ -1705,6 +1661,14 @@
         "tagTypeId": "topic",
         "createdAt": "2023-08-08T11:57:44.000Z",
         "updatedAt": "2023-08-08T11:57:44.000Z",
+        "userId": "user-001"
+      },
+      {
+        "id": "t_aiincident",
+        "name": "AIIncident",
+        "tagTypeId": "topic",
+        "createdAt": "2026-12-04T05:09:46.000Z",
+        "updatedAt": "2026-12-04T05:09:46.000Z",
         "userId": "user-001"
       }
     ],
@@ -4134,78 +4098,6 @@
         "userId": "user-001"
       },
       {
-        "resourceId": "r_BV1TvqqByE1T",
-        "tagId": "t_video",
-        "createdAt": "2025-12-20T05:54:33.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1TvqqByE1T",
-        "tagId": "t_bilibili",
-        "createdAt": "2025-12-20T05:54:33.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1TvqqByE1T",
-        "tagId": "t_hdalexjohn",
-        "createdAt": "2025-12-20T05:54:33.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1TvqqByE1T",
-        "tagId": "t_game",
-        "createdAt": "2025-12-20T05:54:33.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV17iBHBQEgY",
-        "tagId": "t_video",
-        "createdAt": "2025-12-22T01:05:55.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV17iBHBQEgY",
-        "tagId": "t_bilibili",
-        "createdAt": "2025-12-22T01:05:55.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV17iBHBQEgY",
-        "tagId": "t_hdalexjohn",
-        "createdAt": "2025-12-22T01:05:55.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV17iBHBQEgY",
-        "tagId": "t_game",
-        "createdAt": "2025-12-22T01:05:55.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1SdvxBCEwD",
-        "tagId": "t_video",
-        "createdAt": "2025-12-29T14:21:28.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1SdvxBCEwD",
-        "tagId": "t_bilibili",
-        "createdAt": "2025-12-29T14:21:28.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1SdvxBCEwD",
-        "tagId": "t_hdalexjohn",
-        "createdAt": "2025-12-29T14:21:28.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1SdvxBCEwD",
-        "tagId": "t_game",
-        "createdAt": "2025-12-29T14:21:28.000Z",
-        "userId": "user-001"
-      },
-      {
         "resourceId": "r_BV1MrKpzLE2t",
         "tagId": "t_video",
         "createdAt": "2025-06-22T16:25:34.000Z",
@@ -4263,36 +4155,6 @@
         "resourceId": "r_BV1vHxMzhEPD",
         "tagId": "t_sql",
         "createdAt": "2025-10-05T12:41:21.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1P2NPedEzB",
-        "tagId": "t_video",
-        "createdAt": "2025-02-07T15:27:57.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1P2NPedEzB",
-        "tagId": "t_bilibili",
-        "createdAt": "2025-02-07T15:27:57.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1P2NPedEzB",
-        "tagId": "t_hdalexjohn",
-        "createdAt": "2025-02-07T15:27:57.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1P2NPedEzB",
-        "tagId": "t_game",
-        "createdAt": "2025-02-07T15:27:57.000Z",
-        "userId": "user-001"
-      },
-      {
-        "resourceId": "r_BV1P2NPedEzB",
-        "tagId": "t_darksouls",
-        "createdAt": "2025-02-07T15:27:57.000Z",
         "userId": "user-001"
       },
       {
@@ -5283,6 +5145,42 @@
         "resourceId": "r_BV1Ph4y1U7Hb",
         "tagId": "t_javascript",
         "createdAt": "2023-08-20T10:17:50.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1drkWzDEPt",
+        "tagId": "t_video",
+        "createdAt": "2026-12-04T05:09:46.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1drkWzDEPt",
+        "tagId": "t_bilibili",
+        "createdAt": "2026-12-04T05:09:46.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1drkWzDEPt",
+        "tagId": "t_hdalexjohn",
+        "createdAt": "2026-12-04T05:09:46.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1drkWzDEPt",
+        "tagId": "t_ai",
+        "createdAt": "2026-12-04T05:09:46.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1drkWzDEPt",
+        "tagId": "t_aiincident",
+        "createdAt": "2026-12-04T05:09:46.000Z",
+        "userId": "user-001"
+      },
+      {
+        "resourceId": "r_BV1drkWzDEPt",
+        "tagId": "t_security",
+        "createdAt": "2026-12-04T05:09:46.000Z",
         "userId": "user-001"
       }
     ],
